@@ -1,0 +1,1001 @@
+DEAL_ID,CUSTOMER_NAME,DEAL_VALUE,CLOSE_DATE,SALES_STAGE,WIN_STATUS,SALES_REP,PRODUCT_LINE
+DEAL0001,RetailHub Corp,5409.0,2024-12-25,Proposal,False,James Wilson,Basic Package
+DEAL0002,PrimeVector,33434.0,2025-08-07,Pending,False,Mike Chen,Premium Security
+DEAL0003,TechCorp Inc,23075.0,2025-09-16,Closed,True,Mike Chen,CX Insights
+DEAL0004,Polarbyte,30247.0,2024-05-03,Qualification,False,Sarah Johnson,Analytics Pro
+DEAL0005,RetailHub Corp,61925.0,2024-07-30,Prospecting,False,Ava Thompson,Analytics Pro
+DEAL0006,HealthPlus Group,25851.0,2024-09-09,Lost,False,Liam Patel,Automation Hub
+DEAL0007,DataDriven Co,102245.0,2025-05-13,Closed,True,James Wilson,Data Lake Manager
+DEAL0008,SecureBank Ltd,74591.0,2025-08-11,Closed,True,Liam Patel,Data Lake Manager
+DEAL0009,Polarbyte,10881.0,2024-10-15,Qualification,False,Priya Nair,Basic Package
+DEAL0010,Apex Dynamics,160435.0,2025-05-28,Qualification,False,Mike Chen,Enterprise Suite
+DEAL0011,Zenith Data,107397.0,2024-09-27,Proposal,False,James Wilson,Automation Hub
+DEAL0012,EduNext Systems,5750.0,2025-02-11,Negotiation,False,Mike Chen,Basic Package
+DEAL0013,Apex Dynamics,71785.0,2025-06-21,Negotiation,False,Priya Nair,Analytics Pro
+DEAL0014,CloudNet Global,65819.0,2025-04-19,Proposal,False,Ethan Brooks,DevOps Accelerator
+DEAL0015,FinEdge Partners,59013.0,2024-10-24,Closed,True,Mike Chen,Analytics Pro
+DEAL0016,SynapseWare,52087.0,2025-04-18,Qualification,False,Liam Patel,Premium Security
+DEAL0017,NovaLogix,108886.0,2025-02-20,Proposal,False,Sarah Johnson,Automation Hub
+DEAL0018,NovaLogix,68857.0,2025-08-31,Proposal,False,Liam Patel,Analytics Pro
+DEAL0019,Zenith Data,33675.0,2025-02-28,Negotiation,False,Ethan Brooks,Automation Hub
+DEAL0020,VertexIQ,48801.0,2024-11-01,Closed,True,Liam Patel,Analytics Pro
+DEAL0021,DataDriven Co,36726.0,2025-01-04,Negotiation,False,James Wilson,DevOps Accelerator
+DEAL0022,Zenith Data,101622.0,2024-07-21,Prospecting,False,Liam Patel,Automation Hub
+DEAL0023,DataDriven Co,50902.0,2025-06-12,Closed,True,Noah Kim,Data Lake Manager
+DEAL0024,GrowthStart Up,29915.0,2025-08-15,Qualification,False,Rachel Torres,DevOps Accelerator
+DEAL0025,Apex Dynamics,75333.0,2025-07-29,Prospecting,False,Liam Patel,Premium Security
+DEAL0026,PrimeVector,87352.0,2025-05-27,Lost,False,Sarah Johnson,DevOps Accelerator
+DEAL0027,FinEdge Partners,16169.0,2025-08-25,Pending,False,Ethan Brooks,Basic Package
+DEAL0028,BlueWave Digital,9830.0,2025-05-05,Closed,True,Rachel Torres,Basic Package
+DEAL0029,FinEdge Partners,48053.0,2025-10-01,Closed,True,Noah Kim,DevOps Accelerator
+DEAL0030,EduNext Systems,86542.0,2025-06-16,Negotiation,False,Noah Kim,Premium Security
+DEAL0031,HealthPlus Group,25016.0,2024-09-15,Qualification,False,Noah Kim,Analytics Pro
+DEAL0032,VertexIQ,197009.0,2024-11-05,Negotiation,False,Sarah Johnson,Enterprise Suite
+DEAL0033,RetailHub Corp,10947.0,2024-11-22,Prospecting,False,Sarah Johnson,Basic Package
+DEAL0034,SecureBank Ltd,72541.0,2024-12-16,Lost,False,Mike Chen,Analytics Pro
+DEAL0035,DataDriven Co,27071.0,2025-05-27,Proposal,False,Ava Thompson,DevOps Accelerator
+DEAL0036,HelixOps,59792.0,2025-05-20,Closed,True,Olivia Garcia,Premium Security
+DEAL0037,EduNext Systems,25880.0,2025-03-11,Negotiation,False,Liam Patel,CX Insights
+DEAL0038,SynapseWare,87422.0,2024-04-21,Qualification,False,Mike Chen,Data Lake Manager
+DEAL0039,NovaLogix,29725.0,2025-10-24,Pending,False,Sarah Johnson,Analytics Pro
+DEAL0040,RetailHub Corp,21690.0,2024-12-05,Closed,True,Sarah Johnson,Analytics Pro
+DEAL0041,SmallBiz Solutions,16597.0,2024-11-13,Lost,False,James Wilson,Basic Package
+DEAL0042,NovaLogix,19834.0,2025-09-16,Lost,False,Mike Chen,Basic Package
+DEAL0043,GreenEnergy PLC,33250.0,2024-05-23,Negotiation,False,Noah Kim,Analytics Pro
+DEAL0044,VertexIQ,81953.0,2025-05-31,Lost,False,Liam Patel,Premium Security
+DEAL0045,BlueWave Digital,21181.0,2025-06-25,Prospecting,False,Ethan Brooks,Analytics Pro
+DEAL0046,SmallBiz Solutions,38941.0,2024-06-11,Qualification,False,Mike Chen,CX Insights
+DEAL0047,GrowthStart Up,145544.0,2024-10-20,Prospecting,False,James Wilson,Enterprise Suite
+DEAL0048,DataDriven Co,27465.0,2024-06-30,Proposal,False,Liam Patel,Analytics Pro
+DEAL0049,RetailHub Corp,56509.0,2024-06-16,Proposal,False,Mike Chen,Premium Security
+DEAL0050,PrimeVector,30833.0,2025-08-12,Proposal,False,Sarah Johnson,DevOps Accelerator
+DEAL0051,RetailHub Corp,7294.0,2024-09-12,Closed,True,Rachel Torres,Basic Package
+DEAL0052,GreenEnergy PLC,43826.0,2024-05-28,Negotiation,False,Liam Patel,CX Insights
+DEAL0053,TechCorp Inc,83158.0,2024-09-09,Qualification,False,Liam Patel,Enterprise Suite
+DEAL0054,SynapseWare,50976.0,2024-08-27,Closed,True,Priya Nair,Automation Hub
+DEAL0055,DataDriven Co,57651.0,2024-05-22,Prospecting,False,James Wilson,CX Insights
+DEAL0056,Zenith Data,53534.0,2025-10-25,Pending,False,Noah Kim,Automation Hub
+DEAL0057,NovaLogix,151463.0,2024-09-15,Closed,True,Sarah Johnson,Enterprise Suite
+DEAL0058,VertexIQ,171159.0,2024-12-07,Closed,True,Noah Kim,Enterprise Suite
+DEAL0059,HelixOps,50626.0,2025-09-03,Closed,True,Mike Chen,Premium Security
+DEAL0060,RetailHub Corp,28981.0,2025-07-25,Qualification,False,Liam Patel,Premium Security
+DEAL0061,RetailHub Corp,19586.0,2024-12-15,Lost,False,Olivia Garcia,Basic Package
+DEAL0062,SecureBank Ltd,93513.0,2024-11-19,Closed,True,Liam Patel,Enterprise Suite
+DEAL0063,NovaLogix,64179.0,2025-03-07,Proposal,False,James Wilson,Data Lake Manager
+DEAL0064,EduNext Systems,76876.0,2025-05-21,Prospecting,False,Ava Thompson,Automation Hub
+DEAL0065,TechCorp Inc,128548.0,2025-07-20,Proposal,False,Ava Thompson,Data Lake Manager
+DEAL0066,HelixOps,6200.0,2025-02-26,Proposal,False,Priya Nair,Basic Package
+DEAL0067,SecureBank Ltd,76804.0,2025-04-07,Closed,True,James Wilson,Premium Security
+DEAL0068,SynapseWare,67353.0,2025-04-24,Negotiation,False,Noah Kim,Data Lake Manager
+DEAL0069,PrimeVector,105173.0,2025-09-24,Qualification,False,Priya Nair,Automation Hub
+DEAL0070,FinEdge Partners,14074.0,2025-07-26,Closed,True,Mike Chen,Basic Package
+DEAL0071,PrimeVector,20000.0,2024-09-17,Closed,True,Rachel Torres,Basic Package
+DEAL0072,NovaLogix,61930.0,2025-03-01,Negotiation,False,James Wilson,Automation Hub
+DEAL0073,FinEdge Partners,91244.0,2024-05-20,Negotiation,False,Sarah Johnson,Automation Hub
+DEAL0074,FinEdge Partners,15392.0,2024-07-26,Proposal,False,Sarah Johnson,Basic Package
+DEAL0075,FinEdge Partners,127439.0,2025-05-22,Prospecting,False,Rachel Torres,Enterprise Suite
+DEAL0076,GrowthStart Up,74057.0,2025-09-23,Qualification,False,Mike Chen,DevOps Accelerator
+DEAL0077,Zenith Data,24722.0,2024-09-19,Prospecting,False,Noah Kim,Premium Security
+DEAL0078,DataDriven Co,62967.0,2025-02-24,Closed,True,Sarah Johnson,Premium Security
+DEAL0079,CloudNet Global,72795.0,2025-08-23,Proposal,False,James Wilson,Automation Hub
+DEAL0080,CloudNet Global,58708.0,2025-06-19,Negotiation,False,Noah Kim,Analytics Pro
+DEAL0081,DataDriven Co,52675.0,2024-09-14,Lost,False,James Wilson,CX Insights
+DEAL0082,TechCorp Inc,43206.0,2024-08-06,Qualification,False,Rachel Torres,Premium Security
+DEAL0083,RetailHub Corp,132548.0,2024-08-07,Proposal,False,Priya Nair,Data Lake Manager
+DEAL0084,GrowthStart Up,39803.0,2024-08-25,Closed,True,Liam Patel,Premium Security
+DEAL0085,GreenEnergy PLC,163388.0,2025-06-11,Lost,False,Ava Thompson,Enterprise Suite
+DEAL0086,RetailHub Corp,73634.0,2025-04-29,Closed,True,James Wilson,Data Lake Manager
+DEAL0087,GreenEnergy PLC,132999.0,2024-10-30,Closed,True,Liam Patel,Enterprise Suite
+DEAL0088,FinEdge Partners,66517.0,2025-07-23,Qualification,False,Ethan Brooks,Data Lake Manager
+DEAL0089,NovaLogix,56532.0,2025-01-01,Lost,False,Sarah Johnson,CX Insights
+DEAL0090,HealthPlus Group,19369.0,2025-01-08,Negotiation,False,Olivia Garcia,Basic Package
+DEAL0091,GrowthStart Up,82219.0,2025-09-13,Closed,True,Olivia Garcia,Automation Hub
+DEAL0092,NovaLogix,34654.0,2024-09-24,Lost,False,Liam Patel,CX Insights
+DEAL0093,FinEdge Partners,11311.0,2025-03-22,Proposal,False,Sarah Johnson,Basic Package
+DEAL0094,PrimeVector,12110.0,2024-04-18,Qualification,False,James Wilson,CX Insights
+DEAL0095,NovaLogix,86531.0,2025-07-23,Qualification,False,Olivia Garcia,Data Lake Manager
+DEAL0096,EduNext Systems,116951.0,2025-05-28,Proposal,False,Noah Kim,Data Lake Manager
+DEAL0097,BlueWave Digital,25066.0,2024-10-26,Closed,True,Ethan Brooks,Automation Hub
+DEAL0098,PrimeVector,57692.0,2024-12-04,Qualification,False,Rachel Torres,CX Insights
+DEAL0099,HealthPlus Group,42554.0,2024-09-09,Qualification,False,Olivia Garcia,Analytics Pro
+DEAL0100,EduNext Systems,78225.0,2025-10-02,Proposal,False,Priya Nair,Automation Hub
+DEAL0101,Zenith Data,43173.0,2024-08-26,Lost,False,Olivia Garcia,Analytics Pro
+DEAL0102,SynapseWare,90946.0,2024-07-07,Proposal,False,James Wilson,Data Lake Manager
+DEAL0103,EduNext Systems,40241.0,2025-07-08,Negotiation,False,Noah Kim,DevOps Accelerator
+DEAL0104,RetailHub Corp,103339.0,2025-08-16,Closed,True,Priya Nair,Data Lake Manager
+DEAL0105,DataDriven Co,67858.0,2025-03-13,Proposal,False,Sarah Johnson,Analytics Pro
+DEAL0106,Polarbyte,104184.0,2025-09-02,Pending,False,Mike Chen,Enterprise Suite
+DEAL0107,Zenith Data,72321.0,2025-08-13,Pending,False,James Wilson,DevOps Accelerator
+DEAL0108,RetailHub Corp,44399.0,2024-08-19,Proposal,False,Rachel Torres,CX Insights
+DEAL0109,RetailHub Corp,67941.0,2024-07-24,Negotiation,False,Rachel Torres,Enterprise Suite
+DEAL0110,GrowthStart Up,24582.0,2025-01-20,Proposal,False,Ava Thompson,DevOps Accelerator
+DEAL0111,SynapseWare,80901.0,2024-11-12,Proposal,False,Olivia Garcia,Premium Security
+DEAL0112,HealthPlus Group,47905.0,2024-07-03,Prospecting,False,Ava Thompson,CX Insights
+DEAL0113,RetailHub Corp,41484.0,2025-05-23,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0114,SynapseWare,49358.0,2024-12-25,Proposal,False,Mike Chen,DevOps Accelerator
+DEAL0115,NovaLogix,55735.0,2025-05-16,Lost,False,Ethan Brooks,Automation Hub
+DEAL0116,RetailHub Corp,7267.0,2025-05-01,Qualification,False,Liam Patel,Basic Package
+DEAL0117,BlueWave Digital,48043.0,2025-07-29,Qualification,False,Liam Patel,Premium Security
+DEAL0118,BlueWave Digital,101121.0,2024-06-12,Negotiation,False,Sarah Johnson,Data Lake Manager
+DEAL0119,Apex Dynamics,69584.0,2025-09-09,Pending,False,Olivia Garcia,Analytics Pro
+DEAL0120,VertexIQ,190913.0,2024-09-08,Qualification,False,Sarah Johnson,Enterprise Suite
+DEAL0121,Apex Dynamics,90142.0,2025-05-03,Closed,True,Liam Patel,Data Lake Manager
+DEAL0122,RetailHub Corp,65179.0,2025-01-26,Closed,True,Priya Nair,Analytics Pro
+DEAL0123,Apex Dynamics,43827.0,2025-09-03,Proposal,False,Ethan Brooks,CX Insights
+DEAL0124,HealthPlus Group,25022.0,2024-09-27,Closed,True,Ava Thompson,CX Insights
+DEAL0125,PrimeVector,38670.0,2024-11-18,Closed,True,Sarah Johnson,Premium Security
+DEAL0126,Zenith Data,37124.0,2024-12-03,Closed,True,Sarah Johnson,CX Insights
+DEAL0127,DataDriven Co,15530.0,2024-07-21,Proposal,False,Ava Thompson,Basic Package
+DEAL0128,Apex Dynamics,26590.0,2025-01-09,Qualification,False,Ethan Brooks,Premium Security
+DEAL0129,NovaLogix,44799.0,2024-11-02,Prospecting,False,Liam Patel,Analytics Pro
+DEAL0130,SecureBank Ltd,80255.0,2025-01-17,Negotiation,False,Ava Thompson,Automation Hub
+DEAL0131,PrimeVector,120440.0,2024-09-14,Closed,True,Sarah Johnson,Enterprise Suite
+DEAL0132,SmallBiz Solutions,59389.0,2025-07-24,Qualification,False,Sarah Johnson,Data Lake Manager
+DEAL0133,TechCorp Inc,41039.0,2025-06-22,Closed,True,Olivia Garcia,Analytics Pro
+DEAL0134,VertexIQ,51266.0,2025-05-26,Qualification,False,Mike Chen,Premium Security
+DEAL0135,FinEdge Partners,60883.0,2025-02-06,Closed,True,Ethan Brooks,Analytics Pro
+DEAL0136,EduNext Systems,35012.0,2025-04-18,Qualification,False,Mike Chen,Premium Security
+DEAL0137,Apex Dynamics,121777.0,2024-09-13,Proposal,False,James Wilson,Enterprise Suite
+DEAL0138,GrowthStart Up,14700.0,2025-01-27,Qualification,False,Priya Nair,Basic Package
+DEAL0139,SmallBiz Solutions,18045.0,2024-12-17,Lost,False,Ethan Brooks,Basic Package
+DEAL0140,SecureBank Ltd,55353.0,2025-03-27,Lost,False,Noah Kim,CX Insights
+DEAL0141,VertexIQ,31658.0,2024-07-29,Proposal,False,Mike Chen,Data Lake Manager
+DEAL0142,SynapseWare,33756.0,2025-03-31,Closed,True,Rachel Torres,CX Insights
+DEAL0143,HelixOps,60000.0,2025-07-04,Closed,True,Priya Nair,CX Insights
+DEAL0144,Zenith Data,78931.0,2024-07-13,Qualification,False,Priya Nair,DevOps Accelerator
+DEAL0145,SecureBank Ltd,141635.0,2025-01-24,Prospecting,False,Priya Nair,Data Lake Manager
+DEAL0146,SynapseWare,49963.0,2024-09-13,Lost,False,Olivia Garcia,DevOps Accelerator
+DEAL0147,VertexIQ,34046.0,2025-09-18,Lost,False,Ethan Brooks,CX Insights
+DEAL0148,GreenEnergy PLC,90000.0,2025-01-26,Closed,True,Ethan Brooks,Premium Security
+DEAL0149,Polarbyte,69608.0,2024-12-20,Proposal,False,Priya Nair,Automation Hub
+DEAL0150,SecureBank Ltd,175430.0,2025-03-21,Proposal,False,James Wilson,Enterprise Suite
+DEAL0151,PrimeVector,46089.0,2025-01-25,Closed,True,James Wilson,CX Insights
+DEAL0152,TechCorp Inc,82332.0,2024-07-01,Prospecting,False,Mike Chen,DevOps Accelerator
+DEAL0153,RetailHub Corp,54045.0,2024-08-14,Qualification,False,Priya Nair,Automation Hub
+DEAL0154,HelixOps,92031.0,2024-12-23,Lost,False,Ethan Brooks,Data Lake Manager
+DEAL0155,PrimeVector,58577.0,2024-09-16,Closed,True,Ethan Brooks,CX Insights
+DEAL0156,FinEdge Partners,122124.0,2024-06-25,Prospecting,False,Priya Nair,Data Lake Manager
+DEAL0157,GreenEnergy PLC,55217.0,2025-06-01,Qualification,False,Ethan Brooks,Automation Hub
+DEAL0158,PrimeVector,20000.0,2024-09-17,Closed,True,Rachel Torres,Basic Package
+DEAL0159,VertexIQ,57413.0,2025-06-14,Closed,True,Priya Nair,Analytics Pro
+DEAL0160,EduNext Systems,38176.0,2025-03-18,Qualification,False,James Wilson,Automation Hub
+DEAL0161,EduNext Systems,66642.0,2025-07-03,Closed,True,Sarah Johnson,Data Lake Manager
+DEAL0162,SmallBiz Solutions,34993.0,2025-05-15,Closed,True,Sarah Johnson,Premium Security
+DEAL0163,DataDriven Co,85917.0,2024-10-10,Closed,True,Ava Thompson,Automation Hub
+DEAL0164,Zenith Data,19298.0,2025-09-20,Negotiation,False,Priya Nair,Basic Package
+DEAL0165,NovaLogix,80746.0,2024-07-08,Prospecting,False,Rachel Torres,DevOps Accelerator
+DEAL0166,GrowthStart Up,106185.0,2024-05-31,Proposal,False,Mike Chen,Enterprise Suite
+DEAL0167,Zenith Data,44227.0,2025-07-19,Proposal,False,Sarah Johnson,CX Insights
+DEAL0168,SecureBank Ltd,39555.0,2024-11-25,Qualification,False,James Wilson,Premium Security
+DEAL0169,Polarbyte,14143.0,2025-09-09,Pending,False,Olivia Garcia,Basic Package
+DEAL0170,Apex Dynamics,65835.0,2024-04-15,Proposal,False,Ava Thompson,Analytics Pro
+DEAL0171,BlueWave Digital,56974.0,2024-12-05,Lost,False,Priya Nair,DevOps Accelerator
+DEAL0172,GrowthStart Up,174811.0,2024-11-24,Closed,True,James Wilson,Enterprise Suite
+DEAL0173,SecureBank Ltd,80000.0,2025-05-20,Closed,True,Rachel Torres,Analytics Pro
+DEAL0174,HealthPlus Group,26391.0,2025-07-18,Negotiation,False,Sarah Johnson,Analytics Pro
+DEAL0175,EduNext Systems,41524.0,2024-06-08,Qualification,False,Sarah Johnson,CX Insights
+DEAL0176,EduNext Systems,49315.0,2025-05-08,Closed,True,Ava Thompson,Analytics Pro
+DEAL0177,FinEdge Partners,16262.0,2025-02-05,Proposal,False,Olivia Garcia,Basic Package
+DEAL0178,PrimeVector,42861.0,2025-06-07,Prospecting,False,James Wilson,Analytics Pro
+DEAL0179,DataDriven Co,52336.0,2025-05-19,Closed,True,Mike Chen,Premium Security
+DEAL0180,Polarbyte,83495.0,2025-09-23,Pending,False,Olivia Garcia,Enterprise Suite
+DEAL0181,SynapseWare,82560.0,2025-10-17,Pending,False,Priya Nair,Automation Hub
+DEAL0182,HelixOps,48408.0,2025-05-16,Closed,True,Noah Kim,CX Insights
+DEAL0183,Polarbyte,75377.0,2025-07-12,Proposal,False,Sarah Johnson,DevOps Accelerator
+DEAL0184,TechCorp Inc,33123.0,2025-01-19,Proposal,False,Mike Chen,CX Insights
+DEAL0185,Zenith Data,32796.0,2024-10-22,Closed,True,Olivia Garcia,Analytics Pro
+DEAL0186,HealthPlus Group,110650.0,2025-08-22,Negotiation,False,Ava Thompson,Enterprise Suite
+DEAL0187,Zenith Data,54458.0,2025-07-02,Lost,False,Liam Patel,DevOps Accelerator
+DEAL0188,VertexIQ,43983.0,2025-08-17,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0189,GrowthStart Up,33843.0,2024-11-08,Negotiation,False,Rachel Torres,CX Insights
+DEAL0190,EduNext Systems,83955.0,2024-05-13,Prospecting,False,Liam Patel,Data Lake Manager
+DEAL0191,SecureBank Ltd,183179.0,2025-02-12,Closed,True,Ethan Brooks,Enterprise Suite
+DEAL0192,GrowthStart Up,74005.0,2025-04-20,Closed,True,Liam Patel,Automation Hub
+DEAL0193,PrimeVector,81768.0,2024-10-31,Closed,True,Ava Thompson,Enterprise Suite
+DEAL0194,HelixOps,15552.0,2025-03-24,Proposal,False,Ethan Brooks,CX Insights
+DEAL0195,SynapseWare,90000.0,2024-11-16,Closed,True,Sarah Johnson,DevOps Accelerator
+DEAL0196,PrimeVector,58367.0,2025-05-19,Closed,True,Rachel Torres,Analytics Pro
+DEAL0197,VertexIQ,120000.0,2025-02-20,Closed,True,Mike Chen,Automation Hub
+DEAL0198,Polarbyte,175755.0,2024-11-14,Closed,True,James Wilson,Enterprise Suite
+DEAL0199,TechCorp Inc,60730.0,2024-12-24,Lost,False,Noah Kim,Premium Security
+DEAL0200,GrowthStart Up,18108.0,2025-02-14,Proposal,False,Ava Thompson,CX Insights
+DEAL0201,VertexIQ,15612.0,2025-04-28,Proposal,False,Priya Nair,Basic Package
+DEAL0202,VertexIQ,79459.0,2024-05-26,Prospecting,False,James Wilson,Automation Hub
+DEAL0203,GreenEnergy PLC,36958.0,2024-09-05,Negotiation,False,Olivia Garcia,DevOps Accelerator
+DEAL0204,BlueWave Digital,29150.0,2024-12-24,Prospecting,False,Ethan Brooks,Premium Security
+DEAL0205,EduNext Systems,25336.0,2024-12-17,Negotiation,False,Olivia Garcia,Automation Hub
+DEAL0206,PrimeVector,37476.0,2024-07-02,Negotiation,False,Ava Thompson,DevOps Accelerator
+DEAL0207,SynapseWare,73573.0,2024-09-11,Proposal,False,Ethan Brooks,Data Lake Manager
+DEAL0208,Zenith Data,79276.0,2025-01-31,Negotiation,False,Liam Patel,Analytics Pro
+DEAL0209,SmallBiz Solutions,71099.0,2024-08-08,Prospecting,False,Ethan Brooks,Analytics Pro
+DEAL0210,DataDriven Co,67968.0,2024-09-02,Prospecting,False,Ava Thompson,DevOps Accelerator
+DEAL0211,HelixOps,155718.0,2025-07-30,Closed,True,Olivia Garcia,Enterprise Suite
+DEAL0212,SynapseWare,143993.0,2025-06-22,Proposal,False,Mike Chen,Data Lake Manager
+DEAL0213,BlueWave Digital,20011.0,2025-05-08,Qualification,False,Rachel Torres,DevOps Accelerator
+DEAL0214,NovaLogix,12692.0,2025-01-04,Negotiation,False,Olivia Garcia,Basic Package
+DEAL0215,SecureBank Ltd,44851.0,2024-11-04,Closed,True,Ethan Brooks,CX Insights
+DEAL0216,PrimeVector,32752.0,2024-05-21,Prospecting,False,Sarah Johnson,CX Insights
+DEAL0217,RetailHub Corp,8846.0,2024-12-12,Prospecting,False,Mike Chen,Basic Package
+DEAL0218,SynapseWare,18451.0,2025-06-22,Negotiation,False,Rachel Torres,CX Insights
+DEAL0219,NovaLogix,28794.0,2025-08-16,Negotiation,False,Sarah Johnson,Automation Hub
+DEAL0220,CloudNet Global,43608.0,2025-04-02,Closed,True,Liam Patel,Automation Hub
+DEAL0221,HelixOps,55334.0,2025-05-30,Closed,True,Liam Patel,Premium Security
+DEAL0222,SecureBank Ltd,42280.0,2025-04-06,Proposal,False,Olivia Garcia,Premium Security
+DEAL0223,RetailHub Corp,42963.0,2024-11-19,Closed,True,Ava Thompson,CX Insights
+DEAL0224,FinEdge Partners,50433.0,2024-06-17,Proposal,False,Ava Thompson,Premium Security
+DEAL0225,SynapseWare,112404.0,2025-09-23,Negotiation,False,Priya Nair,Automation Hub
+DEAL0226,CloudNet Global,29681.0,2024-07-07,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0227,FinEdge Partners,108746.0,2024-07-25,Prospecting,False,Ava Thompson,Automation Hub
+DEAL0228,VertexIQ,51111.0,2025-09-13,Pending,False,Mike Chen,Automation Hub
+DEAL0229,Zenith Data,34883.0,2025-03-21,Closed,True,Ethan Brooks,Analytics Pro
+DEAL0230,TechCorp Inc,116655.0,2024-12-04,Qualification,False,Liam Patel,Automation Hub
+DEAL0231,Polarbyte,26061.0,2025-08-13,Qualification,False,Ava Thompson,Automation Hub
+DEAL0232,RetailHub Corp,55162.0,2024-10-07,Proposal,False,James Wilson,Automation Hub
+DEAL0233,GrowthStart Up,113835.0,2025-05-15,Negotiation,False,Sarah Johnson,Automation Hub
+DEAL0234,SynapseWare,120000.0,2024-08-25,Closed,True,Sarah Johnson,Automation Hub
+DEAL0235,DataDriven Co,104661.0,2024-09-23,Closed,True,Mike Chen,Data Lake Manager
+DEAL0236,BlueWave Digital,120000.0,2025-04-18,Closed,True,Rachel Torres,Automation Hub
+DEAL0237,HelixOps,23661.0,2024-09-23,Proposal,False,Noah Kim,Analytics Pro
+DEAL0238,VertexIQ,46567.0,2025-01-12,Qualification,False,Priya Nair,Automation Hub
+DEAL0239,SynapseWare,135412.0,2025-06-07,Proposal,False,Mike Chen,Data Lake Manager
+DEAL0240,RetailHub Corp,65684.0,2024-09-11,Closed,True,Liam Patel,Premium Security
+DEAL0241,TechCorp Inc,41836.0,2024-08-24,Negotiation,False,Priya Nair,Data Lake Manager
+DEAL0242,FinEdge Partners,12451.0,2024-09-20,Prospecting,False,Olivia Garcia,Basic Package
+DEAL0243,GrowthStart Up,53847.0,2024-09-17,Negotiation,False,James Wilson,CX Insights
+DEAL0244,Polarbyte,21280.0,2024-11-01,Negotiation,False,James Wilson,DevOps Accelerator
+DEAL0245,EduNext Systems,15410.0,2024-06-14,Qualification,False,Liam Patel,Basic Package
+DEAL0246,SmallBiz Solutions,7290.0,2025-08-17,Negotiation,False,Priya Nair,Basic Package
+DEAL0247,RetailHub Corp,33220.0,2025-06-25,Proposal,False,Noah Kim,DevOps Accelerator
+DEAL0248,SynapseWare,74977.0,2025-03-18,Closed,True,Ethan Brooks,Premium Security
+DEAL0249,DataDriven Co,34198.0,2024-12-06,Closed,True,Liam Patel,CX Insights
+DEAL0250,Polarbyte,10376.0,2025-01-25,Closed,True,Liam Patel,Basic Package
+DEAL0251,GreenEnergy PLC,29288.0,2024-09-18,Negotiation,False,Ava Thompson,Automation Hub
+DEAL0252,CloudNet Global,36466.0,2025-06-04,Closed,True,Mike Chen,DevOps Accelerator
+DEAL0253,SmallBiz Solutions,101364.0,2024-09-30,Prospecting,False,Liam Patel,Data Lake Manager
+DEAL0254,GrowthStart Up,87220.0,2025-06-27,Closed,True,Ava Thompson,Automation Hub
+DEAL0255,Polarbyte,15858.0,2025-02-27,Prospecting,False,Sarah Johnson,Basic Package
+DEAL0256,DataDriven Co,127427.0,2025-01-26,Negotiation,False,Olivia Garcia,Enterprise Suite
+DEAL0257,PrimeVector,19496.0,2024-09-06,Lost,False,James Wilson,Analytics Pro
+DEAL0258,NovaLogix,68284.0,2025-02-06,Negotiation,False,Rachel Torres,Analytics Pro
+DEAL0259,DataDriven Co,112685.0,2025-05-07,Proposal,False,Noah Kim,Enterprise Suite
+DEAL0260,HealthPlus Group,120000.0,2024-08-20,Closed,True,Mike Chen,Automation Hub
+DEAL0261,CloudNet Global,74551.0,2025-09-25,Lost,False,James Wilson,Enterprise Suite
+DEAL0262,FinEdge Partners,32068.0,2025-04-07,Proposal,False,Sarah Johnson,Data Lake Manager
+DEAL0263,GrowthStart Up,75176.0,2025-08-26,Pending,False,Mike Chen,Premium Security
+DEAL0264,CloudNet Global,76756.0,2024-08-30,Lost,False,Noah Kim,DevOps Accelerator
+DEAL0265,RetailHub Corp,12405.0,2024-05-05,Qualification,False,Olivia Garcia,Basic Package
+DEAL0266,SynapseWare,176695.0,2024-11-28,Prospecting,False,Sarah Johnson,Enterprise Suite
+DEAL0267,BlueWave Digital,165562.0,2024-08-17,Qualification,False,Mike Chen,Enterprise Suite
+DEAL0268,SecureBank Ltd,76138.0,2025-07-19,Prospecting,False,Ethan Brooks,DevOps Accelerator
+DEAL0269,FinEdge Partners,28609.0,2025-05-26,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0270,Polarbyte,41222.0,2025-03-21,Closed,True,Noah Kim,Data Lake Manager
+DEAL0271,Polarbyte,84469.0,2024-05-03,Prospecting,False,Liam Patel,Automation Hub
+DEAL0272,PrimeVector,17994.0,2025-06-07,Proposal,False,James Wilson,Basic Package
+DEAL0273,RetailHub Corp,28068.0,2025-02-13,Closed,True,Liam Patel,CX Insights
+DEAL0274,Apex Dynamics,78071.0,2025-02-12,Closed,True,Liam Patel,Data Lake Manager
+DEAL0275,BlueWave Digital,14448.0,2025-04-25,Closed,True,Ethan Brooks,Basic Package
+DEAL0276,DataDriven Co,91479.0,2025-03-25,Closed,True,Ava Thompson,Automation Hub
+DEAL0277,SecureBank Ltd,6494.0,2025-07-07,Proposal,False,Liam Patel,Basic Package
+DEAL0278,DataDriven Co,17199.0,2024-09-16,Qualification,False,Noah Kim,Basic Package
+DEAL0279,PrimeVector,58699.0,2024-12-06,Closed,True,Noah Kim,Enterprise Suite
+DEAL0280,GrowthStart Up,55234.0,2024-10-24,Closed,True,Liam Patel,Data Lake Manager
+DEAL0281,SmallBiz Solutions,144505.0,2024-07-26,Proposal,False,Priya Nair,Data Lake Manager
+DEAL0282,Zenith Data,71090.0,2025-08-10,Lost,False,Noah Kim,Automation Hub
+DEAL0283,VertexIQ,80000.0,2025-07-15,Closed,True,James Wilson,Analytics Pro
+DEAL0284,PrimeVector,10485.0,2025-04-06,Closed,True,Ethan Brooks,Basic Package
+DEAL0285,Zenith Data,17494.0,2024-12-21,Qualification,False,James Wilson,Basic Package
+DEAL0286,Polarbyte,48763.0,2024-09-05,Lost,False,Olivia Garcia,CX Insights
+DEAL0287,TechCorp Inc,199644.0,2025-01-02,Negotiation,False,Rachel Torres,Enterprise Suite
+DEAL0288,EduNext Systems,95237.0,2024-10-08,Closed,True,Ethan Brooks,Automation Hub
+DEAL0289,DataDriven Co,30800.0,2025-03-31,Proposal,False,Olivia Garcia,Data Lake Manager
+DEAL0290,TechCorp Inc,16560.0,2025-05-10,Prospecting,False,Mike Chen,CX Insights
+DEAL0291,SynapseWare,39654.0,2025-03-02,Lost,False,Ethan Brooks,Analytics Pro
+DEAL0292,NovaLogix,68503.0,2024-11-17,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0293,DataDriven Co,19472.0,2025-08-10,Proposal,False,Rachel Torres,Basic Package
+DEAL0294,SynapseWare,61386.0,2025-09-28,Pending,False,Liam Patel,Enterprise Suite
+DEAL0295,FinEdge Partners,75939.0,2025-09-09,Pending,False,James Wilson,DevOps Accelerator
+DEAL0296,GrowthStart Up,10655.0,2024-07-19,Negotiation,False,Priya Nair,Basic Package
+DEAL0297,EduNext Systems,47697.0,2025-01-06,Closed,True,Sarah Johnson,DevOps Accelerator
+DEAL0298,TechCorp Inc,40903.0,2025-08-07,Negotiation,False,James Wilson,Analytics Pro
+DEAL0299,FinEdge Partners,52686.0,2025-05-15,Proposal,False,Priya Nair,Automation Hub
+DEAL0300,VertexIQ,45726.0,2025-09-25,Proposal,False,Liam Patel,Data Lake Manager
+DEAL0301,Apex Dynamics,74859.0,2025-07-28,Closed,True,Noah Kim,Premium Security
+DEAL0302,PrimeVector,62026.0,2025-01-19,Closed,True,Ethan Brooks,Analytics Pro
+DEAL0303,BlueWave Digital,11505.0,2025-08-20,Prospecting,False,Sarah Johnson,Basic Package
+DEAL0304,Zenith Data,28205.0,2024-11-16,Negotiation,False,Liam Patel,DevOps Accelerator
+DEAL0305,EduNext Systems,58497.0,2024-08-01,Prospecting,False,Mike Chen,CX Insights
+DEAL0306,HealthPlus Group,13366.0,2024-11-04,Negotiation,False,Olivia Garcia,CX Insights
+DEAL0307,BlueWave Digital,65428.0,2025-07-04,Negotiation,False,Mike Chen,DevOps Accelerator
+DEAL0308,Apex Dynamics,43552.0,2024-12-05,Lost,False,Noah Kim,Analytics Pro
+DEAL0309,NovaLogix,11484.0,2024-11-19,Proposal,False,James Wilson,Basic Package
+DEAL0310,SecureBank Ltd,132120.0,2025-04-13,Qualification,False,Noah Kim,Data Lake Manager
+DEAL0311,GreenEnergy PLC,13693.0,2024-04-28,Qualification,False,Ethan Brooks,Basic Package
+DEAL0312,DataDriven Co,64775.0,2024-09-25,Closed,True,James Wilson,Data Lake Manager
+DEAL0313,GreenEnergy PLC,7399.0,2025-01-13,Prospecting,False,Rachel Torres,Basic Package
+DEAL0314,SecureBank Ltd,60631.0,2024-09-08,Closed,True,Rachel Torres,Premium Security
+DEAL0315,Zenith Data,78811.0,2024-06-30,Prospecting,False,Olivia Garcia,DevOps Accelerator
+DEAL0316,NovaLogix,74544.0,2024-11-15,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0317,SynapseWare,26950.0,2024-06-09,Prospecting,False,Priya Nair,DevOps Accelerator
+DEAL0318,CloudNet Global,102518.0,2025-10-25,Pending,False,Noah Kim,Automation Hub
+DEAL0319,SynapseWare,10085.0,2024-06-17,Proposal,False,Sarah Johnson,Basic Package
+DEAL0320,SecureBank Ltd,136662.0,2024-12-13,Proposal,False,Mike Chen,Enterprise Suite
+DEAL0321,Zenith Data,39502.0,2025-02-08,Closed,True,Noah Kim,CX Insights
+DEAL0322,Zenith Data,157894.0,2024-08-14,Lost,False,James Wilson,Enterprise Suite
+DEAL0323,HelixOps,109299.0,2025-09-02,Pending,False,Rachel Torres,Data Lake Manager
+DEAL0324,GrowthStart Up,90027.0,2025-02-14,Closed,True,Ethan Brooks,Enterprise Suite
+DEAL0325,HealthPlus Group,11477.0,2025-01-17,Closed,True,Sarah Johnson,Basic Package
+DEAL0326,SynapseWare,61374.0,2024-07-11,Negotiation,False,Noah Kim,Analytics Pro
+DEAL0327,EduNext Systems,67696.0,2024-09-16,Proposal,False,Liam Patel,Premium Security
+DEAL0328,Polarbyte,34175.0,2024-10-20,Lost,False,Sarah Johnson,CX Insights
+DEAL0329,GrowthStart Up,38639.0,2024-10-30,Qualification,False,Noah Kim,Data Lake Manager
+DEAL0330,Polarbyte,30621.0,2025-01-17,Negotiation,False,Rachel Torres,CX Insights
+DEAL0331,CloudNet Global,40682.0,2025-05-11,Prospecting,False,Priya Nair,Data Lake Manager
+DEAL0332,EduNext Systems,20450.0,2025-07-08,Negotiation,False,Noah Kim,CX Insights
+DEAL0333,DataDriven Co,54171.0,2024-10-31,Prospecting,False,Noah Kim,CX Insights
+DEAL0334,HelixOps,15584.0,2024-07-26,Qualification,False,Ethan Brooks,Basic Package
+DEAL0335,HealthPlus Group,135052.0,2024-11-20,Qualification,False,James Wilson,Enterprise Suite
+DEAL0336,VertexIQ,110780.0,2024-09-05,Closed,True,James Wilson,Data Lake Manager
+DEAL0337,SecureBank Ltd,24015.0,2025-10-13,Pending,False,Priya Nair,Analytics Pro
+DEAL0338,SmallBiz Solutions,13317.0,2024-04-11,Proposal,False,Ethan Brooks,Basic Package
+DEAL0339,HealthPlus Group,69377.0,2025-04-28,Proposal,False,Rachel Torres,Premium Security
+DEAL0340,BlueWave Digital,77366.0,2025-09-10,Lost,False,Ethan Brooks,Premium Security
+DEAL0341,Polarbyte,78542.0,2024-07-05,Qualification,False,Priya Nair,Analytics Pro
+DEAL0342,RetailHub Corp,48671.0,2025-08-25,Pending,False,Priya Nair,DevOps Accelerator
+DEAL0343,Zenith Data,43430.0,2024-09-21,Prospecting,False,Ava Thompson,DevOps Accelerator
+DEAL0344,HelixOps,54932.0,2025-09-14,Pending,False,Noah Kim,DevOps Accelerator
+DEAL0345,Polarbyte,22620.0,2025-03-12,Prospecting,False,Rachel Torres,CX Insights
+DEAL0346,VertexIQ,31839.0,2024-11-08,Lost,False,Ethan Brooks,Automation Hub
+DEAL0347,GrowthStart Up,16655.0,2024-04-22,Negotiation,False,Priya Nair,Basic Package
+DEAL0348,FinEdge Partners,17502.0,2025-10-12,Pending,False,Ava Thompson,Basic Package
+DEAL0349,RetailHub Corp,77340.0,2025-07-01,Prospecting,False,Ava Thompson,Premium Security
+DEAL0350,SmallBiz Solutions,33495.0,2024-08-04,Negotiation,False,Liam Patel,Data Lake Manager
+DEAL0351,SecureBank Ltd,60903.0,2025-09-13,Pending,False,Ethan Brooks,Data Lake Manager
+DEAL0352,GrowthStart Up,16847.0,2024-11-10,Negotiation,False,Ethan Brooks,Analytics Pro
+DEAL0353,SmallBiz Solutions,90000.0,2025-07-24,Closed,True,Priya Nair,Premium Security
+DEAL0354,DataDriven Co,90000.0,2024-10-11,Closed,True,Ava Thompson,DevOps Accelerator
+DEAL0355,TechCorp Inc,18688.0,2025-07-13,Negotiation,False,Priya Nair,DevOps Accelerator
+DEAL0356,PrimeVector,69720.0,2025-07-18,Lost,False,Olivia Garcia,Analytics Pro
+DEAL0357,RetailHub Corp,19286.0,2024-12-11,Prospecting,False,Priya Nair,CX Insights
+DEAL0358,BlueWave Digital,5782.0,2025-01-31,Proposal,False,Olivia Garcia,Basic Package
+DEAL0359,VertexIQ,26232.0,2025-10-18,Pending,False,Olivia Garcia,DevOps Accelerator
+DEAL0360,RetailHub Corp,175102.0,2024-12-12,Lost,False,Rachel Torres,Enterprise Suite
+DEAL0361,Polarbyte,81261.0,2025-10-01,Negotiation,False,Ethan Brooks,Automation Hub
+DEAL0362,BlueWave Digital,34946.0,2024-12-14,Closed,True,Rachel Torres,Analytics Pro
+DEAL0363,SecureBank Ltd,13576.0,2024-09-28,Proposal,False,Noah Kim,Basic Package
+DEAL0364,SmallBiz Solutions,142355.0,2024-06-08,Qualification,False,Liam Patel,Enterprise Suite
+DEAL0365,CloudNet Global,63246.0,2025-09-16,Negotiation,False,Mike Chen,Data Lake Manager
+DEAL0366,Zenith Data,61604.0,2025-06-18,Proposal,False,Ethan Brooks,Data Lake Manager
+DEAL0367,PrimeVector,25811.0,2024-10-07,Negotiation,False,Ethan Brooks,Premium Security
+DEAL0368,HealthPlus Group,80899.0,2024-05-30,Prospecting,False,Rachel Torres,Premium Security
+DEAL0369,SmallBiz Solutions,16731.0,2025-09-04,Pending,False,Priya Nair,Basic Package
+DEAL0370,SmallBiz Solutions,17870.0,2025-10-07,Pending,False,Ethan Brooks,Analytics Pro
+DEAL0371,Apex Dynamics,33734.0,2025-01-12,Closed,True,Noah Kim,Automation Hub
+DEAL0372,SmallBiz Solutions,62426.0,2025-05-26,Closed,True,James Wilson,DevOps Accelerator
+DEAL0373,SmallBiz Solutions,97551.0,2025-04-03,Closed,True,Ethan Brooks,Automation Hub
+DEAL0374,BlueWave Digital,41315.0,2024-09-21,Proposal,False,Liam Patel,Automation Hub
+DEAL0375,HealthPlus Group,68678.0,2025-04-12,Lost,False,Ava Thompson,DevOps Accelerator
+DEAL0376,HelixOps,66148.0,2024-08-20,Lost,False,Priya Nair,DevOps Accelerator
+DEAL0377,SecureBank Ltd,16912.0,2024-07-25,Prospecting,False,Liam Patel,Basic Package
+DEAL0378,GrowthStart Up,58504.0,2024-11-08,Prospecting,False,Mike Chen,Premium Security
+DEAL0379,EduNext Systems,116628.0,2024-12-04,Proposal,False,Ava Thompson,Data Lake Manager
+DEAL0380,SynapseWare,60000.0,2025-07-09,Closed,True,Ethan Brooks,CX Insights
+DEAL0381,Polarbyte,23551.0,2025-09-17,Pending,False,Liam Patel,DevOps Accelerator
+DEAL0382,SecureBank Ltd,108816.0,2025-08-05,Qualification,False,Liam Patel,Automation Hub
+DEAL0383,TechCorp Inc,97251.0,2025-04-22,Negotiation,False,Rachel Torres,Data Lake Manager
+DEAL0384,SecureBank Ltd,22561.0,2025-05-26,Proposal,False,James Wilson,DevOps Accelerator
+DEAL0385,Zenith Data,77467.0,2025-09-13,Pending,False,Sarah Johnson,Data Lake Manager
+DEAL0386,SynapseWare,52537.0,2024-10-20,Closed,True,Ethan Brooks,Premium Security
+DEAL0387,Zenith Data,88188.0,2025-07-16,Proposal,False,Rachel Torres,Data Lake Manager
+DEAL0388,FinEdge Partners,82171.0,2024-11-15,Proposal,False,James Wilson,Data Lake Manager
+DEAL0389,VertexIQ,5424.0,2025-03-26,Prospecting,False,Noah Kim,Basic Package
+DEAL0390,FinEdge Partners,48809.0,2025-08-03,Lost,False,Priya Nair,CX Insights
+DEAL0391,Polarbyte,88598.0,2025-06-15,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0392,DataDriven Co,44237.0,2025-10-17,Pending,False,Mike Chen,DevOps Accelerator
+DEAL0393,SecureBank Ltd,40630.0,2025-09-06,Pending,False,Ethan Brooks,DevOps Accelerator
+DEAL0394,PrimeVector,123000.0,2025-07-28,Negotiation,False,Noah Kim,Data Lake Manager
+DEAL0395,HealthPlus Group,63968.0,2025-05-02,Closed,True,Rachel Torres,Automation Hub
+DEAL0396,GrowthStart Up,96683.0,2025-02-15,Qualification,False,James Wilson,Data Lake Manager
+DEAL0397,TechCorp Inc,51029.0,2025-08-30,Pending,False,Ethan Brooks,Premium Security
+DEAL0398,PrimeVector,47473.0,2025-02-05,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0399,Apex Dynamics,6077.0,2024-11-20,Qualification,False,Ava Thompson,Basic Package
+DEAL0400,BlueWave Digital,19489.0,2024-09-04,Closed,True,Olivia Garcia,CX Insights
+DEAL0401,SecureBank Ltd,7053.0,2024-11-12,Qualification,False,Ava Thompson,Basic Package
+DEAL0402,HelixOps,90000.0,2024-10-19,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0403,BlueWave Digital,43850.0,2025-05-23,Negotiation,False,Noah Kim,Premium Security
+DEAL0404,HelixOps,192330.0,2025-07-31,Closed,True,Rachel Torres,Enterprise Suite
+DEAL0405,NovaLogix,46581.0,2025-04-20,Negotiation,False,James Wilson,Automation Hub
+DEAL0406,SecureBank Ltd,98012.0,2024-12-16,Negotiation,False,Priya Nair,Data Lake Manager
+DEAL0407,FinEdge Partners,56619.0,2024-12-24,Lost,False,Rachel Torres,Analytics Pro
+DEAL0408,HelixOps,105534.0,2025-06-29,Proposal,False,Rachel Torres,Automation Hub
+DEAL0409,Zenith Data,42439.0,2024-10-22,Qualification,False,Sarah Johnson,Premium Security
+DEAL0410,Zenith Data,61292.0,2025-08-17,Prospecting,False,Priya Nair,Enterprise Suite
+DEAL0411,Zenith Data,48800.0,2024-09-05,Closed,True,Liam Patel,Analytics Pro
+DEAL0412,PrimeVector,81575.0,2025-01-21,Closed,True,Priya Nair,Enterprise Suite
+DEAL0413,Apex Dynamics,88300.0,2025-01-25,Qualification,False,Priya Nair,Automation Hub
+DEAL0414,HealthPlus Group,27564.0,2025-08-02,Prospecting,False,Ava Thompson,DevOps Accelerator
+DEAL0415,GreenEnergy PLC,43735.0,2024-06-14,Proposal,False,Ethan Brooks,CX Insights
+DEAL0416,CloudNet Global,60970.0,2024-11-10,Negotiation,False,Liam Patel,Premium Security
+DEAL0417,PrimeVector,68567.0,2024-04-23,Proposal,False,Mike Chen,Premium Security
+DEAL0418,GrowthStart Up,61685.0,2024-06-12,Negotiation,False,Priya Nair,Data Lake Manager
+DEAL0419,GrowthStart Up,50495.0,2025-07-22,Lost,False,Sarah Johnson,DevOps Accelerator
+DEAL0420,RetailHub Corp,75351.0,2024-07-31,Proposal,False,Rachel Torres,Automation Hub
+DEAL0421,GreenEnergy PLC,105718.0,2024-11-16,Negotiation,False,Rachel Torres,Data Lake Manager
+DEAL0422,SynapseWare,71051.0,2025-01-12,Closed,True,Ava Thompson,DevOps Accelerator
+DEAL0423,SecureBank Ltd,90191.0,2025-09-09,Proposal,False,Liam Patel,Automation Hub
+DEAL0424,GreenEnergy PLC,27320.0,2025-06-01,Closed,True,Olivia Garcia,DevOps Accelerator
+DEAL0425,EduNext Systems,36377.0,2025-08-12,Negotiation,False,Ava Thompson,Data Lake Manager
+DEAL0426,TechCorp Inc,55453.0,2025-08-25,Pending,False,Mike Chen,DevOps Accelerator
+DEAL0427,CloudNet Global,20777.0,2025-01-05,Negotiation,False,Liam Patel,CX Insights
+DEAL0428,SmallBiz Solutions,35930.0,2024-08-18,Proposal,False,Olivia Garcia,Data Lake Manager
+DEAL0429,PrimeVector,46456.0,2025-03-31,Closed,True,Priya Nair,Analytics Pro
+DEAL0430,SynapseWare,11329.0,2024-05-04,Qualification,False,Noah Kim,Basic Package
+DEAL0431,DataDriven Co,106689.0,2025-06-03,Prospecting,False,Mike Chen,Automation Hub
+DEAL0432,PrimeVector,36457.0,2024-10-20,Qualification,False,Ethan Brooks,CX Insights
+DEAL0433,Apex Dynamics,46090.0,2024-04-29,Qualification,False,Noah Kim,Premium Security
+DEAL0434,DataDriven Co,51876.0,2025-08-24,Qualification,False,Ethan Brooks,Enterprise Suite
+DEAL0435,DataDriven Co,86069.0,2024-06-22,Qualification,False,Olivia Garcia,DevOps Accelerator
+DEAL0436,Polarbyte,44781.0,2025-04-18,Closed,True,Ethan Brooks,Premium Security
+DEAL0437,EduNext Systems,71505.0,2024-11-21,Lost,False,Olivia Garcia,Premium Security
+DEAL0438,PrimeVector,96494.0,2024-04-29,Negotiation,False,Ava Thompson,Data Lake Manager
+DEAL0439,TechCorp Inc,47461.0,2025-02-01,Closed,True,Ethan Brooks,Automation Hub
+DEAL0440,BlueWave Digital,118317.0,2025-06-12,Qualification,False,Olivia Garcia,Data Lake Manager
+DEAL0441,Polarbyte,115183.0,2025-09-05,Qualification,False,Ava Thompson,Automation Hub
+DEAL0442,SmallBiz Solutions,110929.0,2025-02-11,Prospecting,False,Olivia Garcia,Automation Hub
+DEAL0443,Polarbyte,40349.0,2024-04-14,Qualification,False,Liam Patel,DevOps Accelerator
+DEAL0444,Zenith Data,51745.0,2025-08-31,Proposal,False,Mike Chen,Premium Security
+DEAL0445,NovaLogix,16241.0,2024-07-08,Qualification,False,Liam Patel,Analytics Pro
+DEAL0446,BlueWave Digital,74127.0,2025-03-08,Prospecting,False,Noah Kim,Premium Security
+DEAL0447,HelixOps,26163.0,2025-05-14,Qualification,False,James Wilson,DevOps Accelerator
+DEAL0448,HelixOps,116799.0,2024-05-31,Negotiation,False,Liam Patel,Data Lake Manager
+DEAL0449,PrimeVector,52699.0,2024-06-19,Qualification,False,Ethan Brooks,Data Lake Manager
+DEAL0450,Polarbyte,118587.0,2025-01-05,Proposal,False,Ava Thompson,Data Lake Manager
+DEAL0451,FinEdge Partners,77740.0,2025-01-23,Negotiation,False,Noah Kim,Analytics Pro
+DEAL0452,EduNext Systems,54800.0,2025-06-09,Closed,True,Priya Nair,Automation Hub
+DEAL0453,VertexIQ,60235.0,2024-10-07,Lost,False,Ethan Brooks,Analytics Pro
+DEAL0454,FinEdge Partners,63718.0,2024-12-20,Lost,False,Priya Nair,DevOps Accelerator
+DEAL0455,Apex Dynamics,14395.0,2024-09-09,Prospecting,False,Ethan Brooks,Basic Package
+DEAL0456,EduNext Systems,58070.0,2025-08-20,Proposal,False,Mike Chen,Premium Security
+DEAL0457,FinEdge Partners,98043.0,2025-02-18,Closed,True,Ava Thompson,Data Lake Manager
+DEAL0458,PrimeVector,38418.0,2025-06-21,Closed,True,Priya Nair,Analytics Pro
+DEAL0459,Polarbyte,42992.0,2025-06-13,Proposal,False,Olivia Garcia,Automation Hub
+DEAL0460,HelixOps,30889.0,2025-08-12,Negotiation,False,James Wilson,Analytics Pro
+DEAL0461,GrowthStart Up,37728.0,2025-09-06,Closed,True,Liam Patel,Analytics Pro
+DEAL0462,GrowthStart Up,124025.0,2024-06-06,Proposal,False,Rachel Torres,Data Lake Manager
+DEAL0463,BlueWave Digital,184271.0,2025-04-24,Negotiation,False,Ava Thompson,Enterprise Suite
+DEAL0464,GreenEnergy PLC,68007.0,2024-11-03,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0465,SecureBank Ltd,67409.0,2025-08-03,Negotiation,False,Olivia Garcia,Data Lake Manager
+DEAL0466,HealthPlus Group,50071.0,2025-08-25,Negotiation,False,Liam Patel,Analytics Pro
+DEAL0467,VertexIQ,24763.0,2024-08-22,Qualification,False,Rachel Torres,Premium Security
+DEAL0468,EduNext Systems,29910.0,2025-09-23,Negotiation,False,Olivia Garcia,Automation Hub
+DEAL0469,SynapseWare,10489.0,2024-12-15,Negotiation,False,Noah Kim,Basic Package
+DEAL0470,SynapseWare,35589.0,2024-05-04,Qualification,False,Priya Nair,DevOps Accelerator
+DEAL0471,NovaLogix,68006.0,2025-06-09,Proposal,False,Rachel Torres,Analytics Pro
+DEAL0472,TechCorp Inc,51720.0,2025-03-26,Proposal,False,Ethan Brooks,DevOps Accelerator
+DEAL0473,HealthPlus Group,99420.0,2025-03-19,Prospecting,False,Olivia Garcia,Automation Hub
+DEAL0474,NovaLogix,40029.0,2024-04-23,Proposal,False,Mike Chen,CX Insights
+DEAL0475,HealthPlus Group,55860.0,2025-06-27,Qualification,False,Rachel Torres,CX Insights
+DEAL0476,TechCorp Inc,60415.0,2025-01-21,Proposal,False,Priya Nair,DevOps Accelerator
+DEAL0477,FinEdge Partners,27435.0,2024-07-02,Qualification,False,Ethan Brooks,CX Insights
+DEAL0478,Zenith Data,101344.0,2024-09-27,Lost,False,Sarah Johnson,Automation Hub
+DEAL0479,RetailHub Corp,110679.0,2024-09-29,Negotiation,False,Sarah Johnson,Automation Hub
+DEAL0480,EduNext Systems,14157.0,2025-02-06,Closed,True,Rachel Torres,Basic Package
+DEAL0481,HelixOps,25379.0,2024-10-16,Closed,True,Priya Nair,CX Insights
+DEAL0482,CloudNet Global,15464.0,2024-12-04,Negotiation,False,Olivia Garcia,Basic Package
+DEAL0483,VertexIQ,29360.0,2025-05-19,Negotiation,False,Rachel Torres,Analytics Pro
+DEAL0484,Polarbyte,53929.0,2024-09-15,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0485,PrimeVector,58002.0,2024-06-07,Negotiation,False,James Wilson,CX Insights
+DEAL0486,HelixOps,59586.0,2025-07-11,Qualification,False,Ava Thompson,Analytics Pro
+DEAL0487,SmallBiz Solutions,40237.0,2025-06-10,Proposal,False,Noah Kim,Data Lake Manager
+DEAL0488,HealthPlus Group,52532.0,2025-05-02,Proposal,False,Ethan Brooks,Analytics Pro
+DEAL0489,GreenEnergy PLC,25115.0,2025-08-04,Closed,True,Olivia Garcia,DevOps Accelerator
+DEAL0490,SynapseWare,29919.0,2025-08-28,Pending,False,Sarah Johnson,DevOps Accelerator
+DEAL0491,HelixOps,78689.0,2025-07-27,Closed,True,Liam Patel,DevOps Accelerator
+DEAL0492,EduNext Systems,25567.0,2024-06-16,Qualification,False,Sarah Johnson,DevOps Accelerator
+DEAL0493,GreenEnergy PLC,28676.0,2025-09-29,Qualification,False,Olivia Garcia,CX Insights
+DEAL0494,CloudNet Global,5742.0,2024-07-26,Qualification,False,Mike Chen,Basic Package
+DEAL0495,SmallBiz Solutions,58092.0,2024-06-06,Qualification,False,Priya Nair,Enterprise Suite
+DEAL0496,BlueWave Digital,23795.0,2025-05-17,Qualification,False,Ethan Brooks,CX Insights
+DEAL0497,Apex Dynamics,41395.0,2024-09-11,Qualification,False,Mike Chen,CX Insights
+DEAL0498,HealthPlus Group,65582.0,2025-06-03,Proposal,False,Noah Kim,Premium Security
+DEAL0499,RetailHub Corp,46658.0,2025-05-25,Qualification,False,Sarah Johnson,CX Insights
+DEAL0500,PrimeVector,118214.0,2025-02-07,Lost,False,Liam Patel,Enterprise Suite
+DEAL0501,SynapseWare,27051.0,2025-01-22,Prospecting,False,Ethan Brooks,CX Insights
+DEAL0502,GrowthStart Up,56129.0,2025-03-23,Negotiation,False,Sarah Johnson,Premium Security
+DEAL0503,RetailHub Corp,52299.0,2025-09-16,Proposal,False,James Wilson,CX Insights
+DEAL0504,SmallBiz Solutions,6653.0,2025-08-17,Pending,False,Ava Thompson,Basic Package
+DEAL0505,Apex Dynamics,104155.0,2025-08-18,Qualification,False,Ava Thompson,Enterprise Suite
+DEAL0506,SmallBiz Solutions,50373.0,2025-02-22,Proposal,False,Rachel Torres,Analytics Pro
+DEAL0507,NovaLogix,55692.0,2025-08-20,Pending,False,Olivia Garcia,Automation Hub
+DEAL0508,DataDriven Co,61051.0,2025-05-01,Lost,False,Noah Kim,Data Lake Manager
+DEAL0509,EduNext Systems,35557.0,2025-03-05,Closed,True,Priya Nair,Analytics Pro
+DEAL0510,Zenith Data,96976.0,2024-12-21,Closed,True,Rachel Torres,Enterprise Suite
+DEAL0511,SmallBiz Solutions,48428.0,2025-01-22,Lost,False,Ethan Brooks,CX Insights
+DEAL0512,BlueWave Digital,46371.0,2024-11-10,Negotiation,False,Liam Patel,CX Insights
+DEAL0513,HealthPlus Group,59306.0,2024-09-12,Negotiation,False,Noah Kim,Premium Security
+DEAL0514,EduNext Systems,49584.0,2025-02-14,Proposal,False,Rachel Torres,DevOps Accelerator
+DEAL0515,PrimeVector,43084.0,2025-09-03,Closed,True,Liam Patel,DevOps Accelerator
+DEAL0516,Apex Dynamics,48522.0,2025-05-18,Proposal,False,James Wilson,CX Insights
+DEAL0517,SecureBank Ltd,51651.0,2024-10-29,Negotiation,False,Ava Thompson,Automation Hub
+DEAL0518,SmallBiz Solutions,42119.0,2025-03-21,Qualification,False,Priya Nair,Data Lake Manager
+DEAL0519,SecureBank Ltd,56149.0,2025-08-23,Qualification,False,James Wilson,CX Insights
+DEAL0520,GreenEnergy PLC,31814.0,2025-01-30,Closed,True,Ethan Brooks,Analytics Pro
+DEAL0521,GreenEnergy PLC,27009.0,2025-02-28,Proposal,False,Mike Chen,Automation Hub
+DEAL0522,Apex Dynamics,49797.0,2025-03-07,Negotiation,False,James Wilson,DevOps Accelerator
+DEAL0523,Apex Dynamics,131648.0,2024-12-17,Qualification,False,Ava Thompson,Data Lake Manager
+DEAL0524,CloudNet Global,70425.0,2025-01-08,Negotiation,False,Noah Kim,Data Lake Manager
+DEAL0525,VertexIQ,79080.0,2025-06-24,Negotiation,False,Ethan Brooks,DevOps Accelerator
+DEAL0526,BlueWave Digital,39294.0,2024-11-16,Prospecting,False,Sarah Johnson,Analytics Pro
+DEAL0527,TechCorp Inc,63578.0,2025-05-06,Proposal,False,Priya Nair,Analytics Pro
+DEAL0528,GreenEnergy PLC,31345.0,2025-04-29,Qualification,False,Ethan Brooks,CX Insights
+DEAL0529,VertexIQ,39893.0,2025-01-24,Prospecting,False,Noah Kim,Analytics Pro
+DEAL0530,VertexIQ,63728.0,2025-08-31,Pending,False,Ava Thompson,Data Lake Manager
+DEAL0531,DataDriven Co,66160.0,2025-04-12,Proposal,False,Noah Kim,Premium Security
+DEAL0532,PrimeVector,75434.0,2025-06-30,Closed,True,Sarah Johnson,DevOps Accelerator
+DEAL0533,SmallBiz Solutions,76371.0,2025-08-25,Closed,True,Sarah Johnson,Enterprise Suite
+DEAL0534,SecureBank Ltd,21010.0,2025-02-08,Negotiation,False,Rachel Torres,CX Insights
+DEAL0535,SynapseWare,97336.0,2024-05-03,Negotiation,False,Ethan Brooks,Enterprise Suite
+DEAL0536,TechCorp Inc,166669.0,2024-05-21,Proposal,False,Sarah Johnson,Enterprise Suite
+DEAL0537,HelixOps,12776.0,2025-09-15,Proposal,False,Priya Nair,CX Insights
+DEAL0538,BlueWave Digital,27246.0,2025-01-18,Lost,False,Rachel Torres,Automation Hub
+DEAL0539,HelixOps,13378.0,2025-08-14,Closed,True,Rachel Torres,Basic Package
+DEAL0540,FinEdge Partners,27578.0,2024-04-11,Qualification,False,Ethan Brooks,Analytics Pro
+DEAL0541,CloudNet Global,77022.0,2025-07-14,Prospecting,False,Liam Patel,Automation Hub
+DEAL0542,RetailHub Corp,55966.0,2024-12-17,Closed,True,James Wilson,DevOps Accelerator
+DEAL0543,SmallBiz Solutions,114658.0,2025-07-12,Negotiation,False,Mike Chen,Automation Hub
+DEAL0544,Apex Dynamics,41205.0,2025-03-22,Closed,True,Noah Kim,CX Insights
+DEAL0545,HealthPlus Group,25355.0,2025-09-23,Qualification,False,Mike Chen,DevOps Accelerator
+DEAL0546,Zenith Data,74873.0,2024-10-28,Qualification,False,Mike Chen,DevOps Accelerator
+DEAL0547,Zenith Data,100231.0,2025-02-28,Qualification,False,Ava Thompson,Enterprise Suite
+DEAL0548,SecureBank Ltd,61488.0,2025-09-09,Closed,True,Priya Nair,Automation Hub
+DEAL0549,NovaLogix,49613.0,2025-07-03,Closed,True,Sarah Johnson,Enterprise Suite
+DEAL0550,Apex Dynamics,53471.0,2025-07-21,Lost,False,Mike Chen,Analytics Pro
+DEAL0551,Zenith Data,46292.0,2025-01-29,Proposal,False,Liam Patel,Automation Hub
+DEAL0552,DataDriven Co,103972.0,2025-03-20,Closed,True,Mike Chen,Data Lake Manager
+DEAL0553,BlueWave Digital,37038.0,2025-06-24,Negotiation,False,James Wilson,Data Lake Manager
+DEAL0554,NovaLogix,10580.0,2024-08-22,Proposal,False,Sarah Johnson,Basic Package
+DEAL0555,RetailHub Corp,84054.0,2024-05-18,Negotiation,False,Ethan Brooks,Automation Hub
+DEAL0556,Zenith Data,40301.0,2025-03-26,Proposal,False,Liam Patel,CX Insights
+DEAL0557,Polarbyte,6643.0,2024-09-02,Closed,True,Priya Nair,Basic Package
+DEAL0558,SecureBank Ltd,61734.0,2025-08-26,Lost,False,Priya Nair,Analytics Pro
+DEAL0559,Apex Dynamics,69807.0,2025-04-28,Proposal,False,Ethan Brooks,Premium Security
+DEAL0560,TechCorp Inc,43965.0,2025-07-01,Negotiation,False,Priya Nair,Data Lake Manager
+DEAL0561,FinEdge Partners,65175.0,2024-09-08,Lost,False,Mike Chen,DevOps Accelerator
+DEAL0562,HealthPlus Group,55354.0,2025-08-19,Closed,True,Liam Patel,Premium Security
+DEAL0563,GrowthStart Up,85166.0,2024-08-11,Qualification,False,Sarah Johnson,DevOps Accelerator
+DEAL0564,SecureBank Ltd,10798.0,2024-12-23,Lost,False,Olivia Garcia,Basic Package
+DEAL0565,TechCorp Inc,63427.0,2025-03-19,Closed,True,Priya Nair,Data Lake Manager
+DEAL0566,SecureBank Ltd,30673.0,2025-03-18,Closed,True,Noah Kim,CX Insights
+DEAL0567,HelixOps,69902.0,2024-12-14,Closed,True,Rachel Torres,Analytics Pro
+DEAL0568,DataDriven Co,37201.0,2025-07-08,Closed,True,Priya Nair,CX Insights
+DEAL0569,DataDriven Co,60180.0,2024-05-16,Qualification,False,Mike Chen,Automation Hub
+DEAL0570,BlueWave Digital,76973.0,2024-12-24,Proposal,False,Priya Nair,Premium Security
+DEAL0571,FinEdge Partners,28082.0,2024-09-28,Qualification,False,James Wilson,DevOps Accelerator
+DEAL0572,Polarbyte,55568.0,2024-12-02,Closed,True,James Wilson,DevOps Accelerator
+DEAL0573,DataDriven Co,44608.0,2025-08-09,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0574,Polarbyte,143728.0,2025-04-15,Lost,False,Liam Patel,Enterprise Suite
+DEAL0575,BlueWave Digital,87700.0,2024-10-25,Proposal,False,Olivia Garcia,Data Lake Manager
+DEAL0576,NovaLogix,49372.0,2025-05-02,Closed,True,Olivia Garcia,Premium Security
+DEAL0577,NovaLogix,32112.0,2025-01-30,Closed,True,Rachel Torres,Analytics Pro
+DEAL0578,VertexIQ,32915.0,2024-12-08,Qualification,False,Olivia Garcia,CX Insights
+DEAL0579,FinEdge Partners,36357.0,2024-09-12,Qualification,False,Liam Patel,Analytics Pro
+DEAL0580,Zenith Data,127441.0,2025-08-05,Closed,True,James Wilson,Data Lake Manager
+DEAL0581,PrimeVector,90000.0,2024-10-18,Closed,True,Sarah Johnson,Premium Security
+DEAL0582,EduNext Systems,45479.0,2024-07-11,Negotiation,False,Mike Chen,DevOps Accelerator
+DEAL0583,DataDriven Co,56104.0,2024-05-09,Proposal,False,Priya Nair,CX Insights
+DEAL0584,BlueWave Digital,31559.0,2025-04-28,Proposal,False,Liam Patel,Analytics Pro
+DEAL0585,Zenith Data,12357.0,2024-05-30,Qualification,False,Liam Patel,Basic Package
+DEAL0586,CloudNet Global,47628.0,2025-09-14,Lost,False,Noah Kim,CX Insights
+DEAL0587,CloudNet Global,6791.0,2025-01-21,Negotiation,False,Rachel Torres,Basic Package
+DEAL0588,NovaLogix,187644.0,2024-08-19,Proposal,False,Liam Patel,Enterprise Suite
+DEAL0589,FinEdge Partners,5172.0,2025-06-24,Negotiation,False,James Wilson,Basic Package
+DEAL0590,Apex Dynamics,44214.0,2025-03-25,Lost,False,Ava Thompson,Analytics Pro
+DEAL0591,VertexIQ,65215.0,2025-09-07,Qualification,False,Mike Chen,Premium Security
+DEAL0592,GrowthStart Up,79522.0,2025-07-07,Negotiation,False,Rachel Torres,Automation Hub
+DEAL0593,SynapseWare,70880.0,2024-10-16,Negotiation,False,James Wilson,Data Lake Manager
+DEAL0594,VertexIQ,56415.0,2025-04-07,Closed,True,Mike Chen,DevOps Accelerator
+DEAL0595,SynapseWare,72189.0,2024-09-28,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0596,GrowthStart Up,9919.0,2025-09-10,Lost,False,Sarah Johnson,Basic Package
+DEAL0597,GrowthStart Up,99475.0,2024-11-05,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0598,HealthPlus Group,30109.0,2025-01-11,Closed,True,Noah Kim,Analytics Pro
+DEAL0599,SynapseWare,63383.0,2024-07-23,Proposal,False,James Wilson,Premium Security
+DEAL0600,HealthPlus Group,24232.0,2024-11-14,Closed,True,Rachel Torres,CX Insights
+DEAL0601,Polarbyte,37924.0,2025-10-29,Pending,False,James Wilson,CX Insights
+DEAL0602,BlueWave Digital,51350.0,2024-12-03,Closed,True,Liam Patel,DevOps Accelerator
+DEAL0603,FinEdge Partners,96307.0,2025-03-06,Qualification,False,Mike Chen,Enterprise Suite
+DEAL0604,HealthPlus Group,18099.0,2025-01-01,Lost,False,Ethan Brooks,Basic Package
+DEAL0605,GrowthStart Up,55830.0,2025-02-10,Lost,False,Priya Nair,Data Lake Manager
+DEAL0606,Polarbyte,87168.0,2024-11-16,Negotiation,False,Liam Patel,DevOps Accelerator
+DEAL0607,CloudNet Global,50469.0,2025-06-08,Negotiation,False,Ethan Brooks,CX Insights
+DEAL0608,Polarbyte,40613.0,2024-12-02,Proposal,False,Olivia Garcia,DevOps Accelerator
+DEAL0609,NovaLogix,16011.0,2025-05-18,Prospecting,False,Mike Chen,Basic Package
+DEAL0610,HealthPlus Group,35013.0,2025-06-05,Proposal,False,Ethan Brooks,Analytics Pro
+DEAL0611,Apex Dynamics,77342.0,2025-01-14,Closed,True,Liam Patel,Premium Security
+DEAL0612,HealthPlus Group,70293.0,2025-02-28,Lost,False,Ava Thompson,Premium Security
+DEAL0613,EduNext Systems,41871.0,2024-05-19,Proposal,False,Rachel Torres,Premium Security
+DEAL0614,Polarbyte,61232.0,2024-06-28,Proposal,False,Sarah Johnson,Premium Security
+DEAL0615,VertexIQ,35570.0,2025-09-28,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0616,PrimeVector,68425.0,2024-09-04,Negotiation,False,Noah Kim,Analytics Pro
+DEAL0617,BlueWave Digital,71626.0,2024-05-17,Qualification,False,Ava Thompson,DevOps Accelerator
+DEAL0618,Zenith Data,39922.0,2025-07-10,Negotiation,False,Sarah Johnson,DevOps Accelerator
+DEAL0619,FinEdge Partners,34142.0,2025-08-30,Qualification,False,James Wilson,Analytics Pro
+DEAL0620,Zenith Data,47047.0,2024-06-21,Qualification,False,Ava Thompson,Automation Hub
+DEAL0621,FinEdge Partners,14383.0,2025-06-08,Negotiation,False,Noah Kim,Basic Package
+DEAL0622,SynapseWare,101046.0,2025-08-21,Proposal,False,Noah Kim,Data Lake Manager
+DEAL0623,GrowthStart Up,79865.0,2025-02-27,Lost,False,James Wilson,Analytics Pro
+DEAL0624,FinEdge Partners,29224.0,2024-06-29,Proposal,False,Ethan Brooks,Automation Hub
+DEAL0625,RetailHub Corp,12193.0,2025-06-04,Negotiation,False,James Wilson,Basic Package
+DEAL0626,Polarbyte,80822.0,2024-10-04,Closed,True,Liam Patel,Data Lake Manager
+DEAL0627,GreenEnergy PLC,38249.0,2025-03-05,Prospecting,False,Sarah Johnson,Premium Security
+DEAL0628,Polarbyte,99767.0,2025-09-27,Pending,False,Noah Kim,Data Lake Manager
+DEAL0629,EduNext Systems,62421.0,2024-12-07,Negotiation,False,Olivia Garcia,Premium Security
+DEAL0630,DataDriven Co,92425.0,2025-06-27,Negotiation,False,Liam Patel,Automation Hub
+DEAL0631,DataDriven Co,112698.0,2025-05-26,Prospecting,False,James Wilson,Enterprise Suite
+DEAL0632,NovaLogix,35330.0,2024-10-03,Closed,True,James Wilson,Premium Security
+DEAL0633,Zenith Data,44077.0,2025-05-10,Qualification,False,Priya Nair,CX Insights
+DEAL0634,SecureBank Ltd,36587.0,2025-02-13,Lost,False,Mike Chen,CX Insights
+DEAL0635,CloudNet Global,45791.0,2024-12-22,Qualification,False,Ava Thompson,CX Insights
+DEAL0636,SecureBank Ltd,60898.0,2025-09-30,Qualification,False,Ava Thompson,DevOps Accelerator
+DEAL0637,PrimeVector,141425.0,2025-07-30,Prospecting,False,Liam Patel,Data Lake Manager
+DEAL0638,GreenEnergy PLC,78447.0,2024-07-20,Negotiation,False,Ava Thompson,Analytics Pro
+DEAL0639,NovaLogix,67318.0,2024-12-16,Negotiation,False,Noah Kim,Automation Hub
+DEAL0640,SmallBiz Solutions,83614.0,2024-10-16,Prospecting,False,Sarah Johnson,Premium Security
+DEAL0641,SynapseWare,20000.0,2024-11-16,Closed,True,Sarah Johnson,Basic Package
+DEAL0642,SynapseWare,19051.0,2025-04-24,Negotiation,False,Ava Thompson,Basic Package
+DEAL0643,DataDriven Co,152145.0,2025-03-09,Proposal,False,Priya Nair,Enterprise Suite
+DEAL0644,CloudNet Global,55916.0,2025-06-29,Negotiation,False,Priya Nair,Premium Security
+DEAL0645,SmallBiz Solutions,11092.0,2025-04-16,Qualification,False,Liam Patel,Basic Package
+DEAL0646,BlueWave Digital,116677.0,2025-02-05,Qualification,False,Mike Chen,Automation Hub
+DEAL0647,VertexIQ,5017.0,2025-06-15,Lost,False,Mike Chen,Basic Package
+DEAL0648,SynapseWare,49647.0,2025-01-10,Lost,False,Sarah Johnson,Premium Security
+DEAL0649,BlueWave Digital,130065.0,2025-06-01,Proposal,False,Rachel Torres,Enterprise Suite
+DEAL0650,Apex Dynamics,27283.0,2025-02-10,Proposal,False,Mike Chen,DevOps Accelerator
+DEAL0651,NovaLogix,5000.0,2025-08-11,Closed,True,Ethan Brooks,Basic Package
+DEAL0652,DataDriven Co,42973.0,2024-09-06,Proposal,False,Rachel Torres,Automation Hub
+DEAL0653,Polarbyte,13691.0,2025-09-24,Prospecting,False,Rachel Torres,Basic Package
+DEAL0654,DataDriven Co,64030.0,2025-02-26,Qualification,False,Liam Patel,DevOps Accelerator
+DEAL0655,SecureBank Ltd,52107.0,2025-06-13,Closed,True,Mike Chen,DevOps Accelerator
+DEAL0656,CloudNet Global,36142.0,2024-09-04,Qualification,False,Liam Patel,Premium Security
+DEAL0657,RetailHub Corp,133688.0,2025-05-12,Qualification,False,Priya Nair,Data Lake Manager
+DEAL0658,PrimeVector,12651.0,2025-05-28,Closed,True,Olivia Garcia,Basic Package
+DEAL0659,EduNext Systems,115502.0,2025-09-05,Prospecting,False,James Wilson,Automation Hub
+DEAL0660,EduNext Systems,64010.0,2024-08-27,Qualification,False,Sarah Johnson,Analytics Pro
+DEAL0661,Apex Dynamics,58028.0,2025-01-22,Closed,True,Mike Chen,Analytics Pro
+DEAL0662,HelixOps,47740.0,2025-07-22,Qualification,False,Sarah Johnson,Analytics Pro
+DEAL0663,Apex Dynamics,71480.0,2025-05-20,Prospecting,False,Olivia Garcia,Data Lake Manager
+DEAL0664,VertexIQ,35947.0,2025-04-09,Qualification,False,Mike Chen,CX Insights
+DEAL0665,SecureBank Ltd,78743.0,2024-12-06,Closed,True,Sarah Johnson,Enterprise Suite
+DEAL0666,SmallBiz Solutions,62753.0,2025-06-14,Closed,True,Sarah Johnson,Automation Hub
+DEAL0667,EduNext Systems,57240.0,2025-01-16,Closed,True,Noah Kim,CX Insights
+DEAL0668,SecureBank Ltd,39759.0,2024-08-17,Qualification,False,Noah Kim,CX Insights
+DEAL0669,EduNext Systems,56368.0,2025-07-09,Proposal,False,Mike Chen,Premium Security
+DEAL0670,DataDriven Co,78852.0,2024-08-15,Lost,False,Noah Kim,Analytics Pro
+DEAL0671,EduNext Systems,81213.0,2025-07-27,Prospecting,False,Liam Patel,Data Lake Manager
+DEAL0672,SecureBank Ltd,18794.0,2025-01-25,Prospecting,False,Liam Patel,Analytics Pro
+DEAL0673,EduNext Systems,12428.0,2025-08-07,Qualification,False,Rachel Torres,Basic Package
+DEAL0674,TechCorp Inc,5207.0,2025-05-15,Prospecting,False,Rachel Torres,Basic Package
+DEAL0675,HelixOps,63443.0,2024-04-15,Qualification,False,Priya Nair,DevOps Accelerator
+DEAL0676,FinEdge Partners,68741.0,2025-05-26,Negotiation,False,Mike Chen,Premium Security
+DEAL0677,FinEdge Partners,127821.0,2024-07-20,Proposal,False,Noah Kim,Enterprise Suite
+DEAL0678,Zenith Data,9308.0,2024-10-03,Lost,False,Mike Chen,Basic Package
+DEAL0679,HelixOps,32864.0,2025-02-11,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0680,CloudNet Global,170969.0,2025-04-15,Proposal,False,Rachel Torres,Enterprise Suite
+DEAL0681,RetailHub Corp,38487.0,2025-06-06,Negotiation,False,Noah Kim,Automation Hub
+DEAL0682,RetailHub Corp,51544.0,2025-09-20,Proposal,False,Sarah Johnson,Enterprise Suite
+DEAL0683,Apex Dynamics,38957.0,2025-03-30,Closed,True,Rachel Torres,DevOps Accelerator
+DEAL0684,RetailHub Corp,24635.0,2024-07-30,Proposal,False,Ethan Brooks,Premium Security
+DEAL0685,FinEdge Partners,42279.0,2024-11-09,Negotiation,False,Mike Chen,Analytics Pro
+DEAL0686,SmallBiz Solutions,45650.0,2024-05-06,Negotiation,False,Rachel Torres,Data Lake Manager
+DEAL0687,SmallBiz Solutions,67713.0,2024-04-22,Proposal,False,Liam Patel,Analytics Pro
+DEAL0688,EduNext Systems,19368.0,2025-02-06,Lost,False,Priya Nair,Basic Package
+DEAL0689,PrimeVector,132759.0,2025-08-19,Closed,True,Ava Thompson,Data Lake Manager
+DEAL0690,GreenEnergy PLC,118523.0,2025-03-28,Closed,True,Priya Nair,Enterprise Suite
+DEAL0691,SynapseWare,106620.0,2025-01-27,Proposal,False,Ethan Brooks,Automation Hub
+DEAL0692,DataDriven Co,43614.0,2025-01-24,Prospecting,False,Sarah Johnson,DevOps Accelerator
+DEAL0693,PrimeVector,13566.0,2025-02-06,Proposal,False,Ethan Brooks,CX Insights
+DEAL0694,Apex Dynamics,127822.0,2025-10-01,Negotiation,False,Priya Nair,Enterprise Suite
+DEAL0695,HelixOps,9743.0,2025-06-19,Closed,True,James Wilson,Basic Package
+DEAL0696,SmallBiz Solutions,30455.0,2025-01-24,Closed,True,Rachel Torres,CX Insights
+DEAL0697,RetailHub Corp,37193.0,2025-10-27,Pending,False,Noah Kim,Automation Hub
+DEAL0698,SynapseWare,57930.0,2024-09-16,Negotiation,False,Mike Chen,CX Insights
+DEAL0699,Apex Dynamics,13280.0,2025-05-19,Qualification,False,Mike Chen,Basic Package
+DEAL0700,RetailHub Corp,154028.0,2025-05-22,Proposal,False,Priya Nair,Enterprise Suite
+DEAL0701,NovaLogix,66288.0,2024-08-26,Prospecting,False,Ethan Brooks,Automation Hub
+DEAL0702,SecureBank Ltd,53645.0,2025-06-05,Lost,False,James Wilson,DevOps Accelerator
+DEAL0703,GrowthStart Up,34283.0,2025-04-26,Qualification,False,Rachel Torres,Premium Security
+DEAL0704,BlueWave Digital,79086.0,2024-11-15,Negotiation,False,Mike Chen,DevOps Accelerator
+DEAL0705,SynapseWare,130969.0,2025-03-04,Proposal,False,Priya Nair,Data Lake Manager
+DEAL0706,SecureBank Ltd,52735.0,2025-06-02,Negotiation,False,Rachel Torres,DevOps Accelerator
+DEAL0707,Polarbyte,60095.0,2024-10-07,Closed,True,Sarah Johnson,Automation Hub
+DEAL0708,DataDriven Co,69783.0,2024-11-01,Prospecting,False,Mike Chen,Analytics Pro
+DEAL0709,Apex Dynamics,78465.0,2024-10-03,Qualification,False,Noah Kim,Analytics Pro
+DEAL0710,HealthPlus Group,118339.0,2025-05-22,Lost,False,Sarah Johnson,Enterprise Suite
+DEAL0711,PrimeVector,41635.0,2024-12-22,Lost,False,James Wilson,CX Insights
+DEAL0712,DataDriven Co,12570.0,2025-06-20,Negotiation,False,Mike Chen,Basic Package
+DEAL0713,RetailHub Corp,148156.0,2025-09-01,Closed,True,Rachel Torres,Enterprise Suite
+DEAL0714,CloudNet Global,22746.0,2025-03-11,Closed,True,Mike Chen,Analytics Pro
+DEAL0715,SecureBank Ltd,34828.0,2025-09-10,Negotiation,False,James Wilson,Automation Hub
+DEAL0716,NovaLogix,34880.0,2025-06-30,Prospecting,False,Mike Chen,DevOps Accelerator
+DEAL0717,HealthPlus Group,160847.0,2025-08-12,Qualification,False,Olivia Garcia,Enterprise Suite
+DEAL0718,Apex Dynamics,21578.0,2024-08-08,Closed,True,Ava Thompson,CX Insights
+DEAL0719,HealthPlus Group,140330.0,2024-07-23,Prospecting,False,Ethan Brooks,Enterprise Suite
+DEAL0720,FinEdge Partners,37193.0,2025-06-29,Closed,True,Priya Nair,Analytics Pro
+DEAL0721,Polarbyte,37481.0,2025-08-28,Proposal,False,Olivia Garcia,DevOps Accelerator
+DEAL0722,VertexIQ,57420.0,2024-12-04,Proposal,False,Liam Patel,Analytics Pro
+DEAL0723,SecureBank Ltd,30763.0,2025-09-01,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0724,GreenEnergy PLC,20993.0,2024-07-30,Proposal,False,Noah Kim,CX Insights
+DEAL0725,Apex Dynamics,56337.0,2025-09-13,Negotiation,False,Ethan Brooks,Analytics Pro
+DEAL0726,CloudNet Global,89371.0,2024-05-24,Negotiation,False,Olivia Garcia,DevOps Accelerator
+DEAL0727,FinEdge Partners,93498.0,2025-03-18,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0728,TechCorp Inc,123591.0,2025-02-20,Qualification,False,Priya Nair,Enterprise Suite
+DEAL0729,Zenith Data,163649.0,2024-10-01,Prospecting,False,James Wilson,Enterprise Suite
+DEAL0730,RetailHub Corp,33124.0,2025-01-22,Proposal,False,Priya Nair,Premium Security
+DEAL0731,CloudNet Global,97517.0,2024-08-31,Negotiation,False,Rachel Torres,Enterprise Suite
+DEAL0732,CloudNet Global,51005.0,2024-11-11,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0733,Zenith Data,132191.0,2025-05-10,Negotiation,False,James Wilson,Enterprise Suite
+DEAL0734,HealthPlus Group,89057.0,2024-11-20,Negotiation,False,Ava Thompson,DevOps Accelerator
+DEAL0735,RetailHub Corp,63660.0,2025-08-06,Proposal,False,Olivia Garcia,Enterprise Suite
+DEAL0736,HelixOps,51026.0,2025-09-22,Closed,True,Ava Thompson,Analytics Pro
+DEAL0737,DataDriven Co,126962.0,2025-03-10,Qualification,False,Ethan Brooks,Enterprise Suite
+DEAL0738,TechCorp Inc,62413.0,2025-08-03,Prospecting,False,Rachel Torres,Premium Security
+DEAL0739,GrowthStart Up,90000.0,2024-09-01,Closed,True,Noah Kim,Premium Security
+DEAL0740,Apex Dynamics,39506.0,2024-09-15,Negotiation,False,Olivia Garcia,Data Lake Manager
+DEAL0741,NovaLogix,10514.0,2024-11-27,Qualification,False,Rachel Torres,Basic Package
+DEAL0742,BlueWave Digital,53970.0,2024-09-23,Closed,True,Ava Thompson,Premium Security
+DEAL0743,PrimeVector,58247.0,2025-07-05,Closed,True,Olivia Garcia,Data Lake Manager
+DEAL0744,Apex Dynamics,59260.0,2025-04-06,Negotiation,False,Priya Nair,Data Lake Manager
+DEAL0745,TechCorp Inc,41691.0,2025-04-04,Proposal,False,Olivia Garcia,Automation Hub
+DEAL0746,HealthPlus Group,49190.0,2025-08-30,Prospecting,False,Olivia Garcia,CX Insights
+DEAL0747,RetailHub Corp,136011.0,2024-11-23,Lost,False,Olivia Garcia,Data Lake Manager
+DEAL0748,NovaLogix,13129.0,2025-05-11,Qualification,False,Mike Chen,Basic Package
+DEAL0749,HealthPlus Group,37728.0,2025-09-22,Pending,False,Mike Chen,Analytics Pro
+DEAL0750,FinEdge Partners,88540.0,2025-09-21,Negotiation,False,James Wilson,Data Lake Manager
+DEAL0751,CloudNet Global,60427.0,2025-07-25,Qualification,False,Priya Nair,Analytics Pro
+DEAL0752,SmallBiz Solutions,16803.0,2025-10-01,Negotiation,False,Liam Patel,Basic Package
+DEAL0753,BlueWave Digital,73004.0,2025-07-09,Lost,False,Ava Thompson,DevOps Accelerator
+DEAL0754,PrimeVector,52212.0,2025-04-06,Closed,True,Liam Patel,CX Insights
+DEAL0755,Zenith Data,20000.0,2025-01-30,Closed,True,James Wilson,Basic Package
+DEAL0756,SecureBank Ltd,84118.0,2025-02-13,Closed,True,Sarah Johnson,Premium Security
+DEAL0757,FinEdge Partners,27631.0,2024-11-10,Qualification,False,Mike Chen,Automation Hub
+DEAL0758,Apex Dynamics,10600.0,2025-04-11,Negotiation,False,Rachel Torres,Basic Package
+DEAL0759,NovaLogix,13962.0,2025-06-29,Qualification,False,Olivia Garcia,Basic Package
+DEAL0760,HealthPlus Group,22062.0,2025-09-07,Pending,False,Olivia Garcia,DevOps Accelerator
+DEAL0761,GrowthStart Up,22295.0,2025-09-05,Lost,False,Ethan Brooks,CX Insights
+DEAL0762,BlueWave Digital,78858.0,2025-03-22,Prospecting,False,Noah Kim,Analytics Pro
+DEAL0763,EduNext Systems,100583.0,2024-10-29,Closed,True,Priya Nair,Automation Hub
+DEAL0764,Apex Dynamics,21285.0,2025-08-13,Prospecting,False,Olivia Garcia,Analytics Pro
+DEAL0765,SmallBiz Solutions,56970.0,2025-07-16,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0766,EduNext Systems,152094.0,2025-07-05,Proposal,False,Olivia Garcia,Enterprise Suite
+DEAL0767,TechCorp Inc,44171.0,2025-08-14,Lost,False,James Wilson,DevOps Accelerator
+DEAL0768,VertexIQ,58248.0,2025-10-22,Pending,False,Mike Chen,Premium Security
+DEAL0769,VertexIQ,77096.0,2025-02-03,Lost,False,Priya Nair,Automation Hub
+DEAL0770,HealthPlus Group,15516.0,2024-09-01,Negotiation,False,Ethan Brooks,Basic Package
+DEAL0771,SynapseWare,36209.0,2025-06-29,Lost,False,Sarah Johnson,CX Insights
+DEAL0772,SynapseWare,105520.0,2025-02-19,Closed,True,Priya Nair,Automation Hub
+DEAL0773,Zenith Data,69858.0,2024-12-31,Prospecting,False,Sarah Johnson,Analytics Pro
+DEAL0774,CloudNet Global,32675.0,2025-07-07,Negotiation,False,Noah Kim,Premium Security
+DEAL0775,PrimeVector,50648.0,2025-02-12,Qualification,False,Sarah Johnson,CX Insights
+DEAL0776,PrimeVector,46247.0,2024-07-31,Qualification,False,Ava Thompson,CX Insights
+DEAL0777,SecureBank Ltd,46212.0,2024-11-30,Prospecting,False,Liam Patel,Analytics Pro
+DEAL0778,Zenith Data,97619.0,2025-01-18,Closed,True,Noah Kim,Enterprise Suite
+DEAL0779,HealthPlus Group,35765.0,2024-06-30,Proposal,False,Rachel Torres,Premium Security
+DEAL0780,GreenEnergy PLC,44079.0,2024-08-15,Closed,True,Rachel Torres,Analytics Pro
+DEAL0781,BlueWave Digital,150985.0,2025-07-14,Negotiation,False,James Wilson,Enterprise Suite
+DEAL0782,FinEdge Partners,46129.0,2024-12-02,Closed,True,Ethan Brooks,Premium Security
+DEAL0783,PrimeVector,6425.0,2024-08-31,Proposal,False,Liam Patel,Basic Package
+DEAL0784,HelixOps,100146.0,2025-05-14,Closed,True,Ava Thompson,Data Lake Manager
+DEAL0785,BlueWave Digital,194029.0,2024-04-15,Qualification,False,Mike Chen,Enterprise Suite
+DEAL0786,Zenith Data,21806.0,2025-05-04,Prospecting,False,Olivia Garcia,CX Insights
+DEAL0787,GrowthStart Up,6730.0,2024-12-18,Lost,False,Priya Nair,Basic Package
+DEAL0788,FinEdge Partners,145067.0,2024-08-08,Prospecting,False,Liam Patel,Data Lake Manager
+DEAL0789,HealthPlus Group,80003.0,2025-09-13,Lost,False,Priya Nair,DevOps Accelerator
+DEAL0790,SmallBiz Solutions,21427.0,2024-08-17,Negotiation,False,Liam Patel,CX Insights
+DEAL0791,SmallBiz Solutions,120507.0,2025-06-03,Lost,False,Ava Thompson,Data Lake Manager
+DEAL0792,TechCorp Inc,103486.0,2025-03-26,Closed,True,Ethan Brooks,Automation Hub
+DEAL0793,VertexIQ,65756.0,2025-09-27,Pending,False,Mike Chen,Automation Hub
+DEAL0794,SynapseWare,23807.0,2024-11-29,Proposal,False,Ethan Brooks,Analytics Pro
+DEAL0795,BlueWave Digital,59124.0,2024-09-24,Closed,True,Olivia Garcia,Automation Hub
+DEAL0796,SynapseWare,5000.0,2025-06-28,Closed,True,James Wilson,Basic Package
+DEAL0797,HelixOps,43749.0,2024-09-09,Lost,False,Ethan Brooks,CX Insights
+DEAL0798,SecureBank Ltd,175074.0,2025-10-12,Pending,False,Priya Nair,Enterprise Suite
+DEAL0799,HelixOps,18371.0,2025-07-25,Closed,True,Olivia Garcia,CX Insights
+DEAL0800,GreenEnergy PLC,59386.0,2025-07-06,Closed,True,James Wilson,Enterprise Suite
+DEAL0801,SynapseWare,105402.0,2025-08-30,Qualification,False,Sarah Johnson,Enterprise Suite
+DEAL0802,FinEdge Partners,122357.0,2025-03-13,Qualification,False,Ethan Brooks,Data Lake Manager
+DEAL0803,GrowthStart Up,84207.0,2024-08-22,Proposal,False,Sarah Johnson,DevOps Accelerator
+DEAL0804,Polarbyte,39409.0,2024-05-20,Proposal,False,Ava Thompson,Analytics Pro
+DEAL0805,CloudNet Global,82204.0,2024-10-09,Proposal,False,Rachel Torres,Premium Security
+DEAL0806,EduNext Systems,115289.0,2025-07-02,Qualification,False,Sarah Johnson,Automation Hub
+DEAL0807,Zenith Data,15253.0,2025-04-19,Prospecting,False,James Wilson,CX Insights
+DEAL0808,GreenEnergy PLC,57426.0,2025-02-14,Prospecting,False,Priya Nair,Analytics Pro
+DEAL0809,TechCorp Inc,45638.0,2025-10-30,Pending,False,Ava Thompson,CX Insights
+DEAL0810,RetailHub Corp,42701.0,2025-09-24,Proposal,False,Priya Nair,Premium Security
+DEAL0811,BlueWave Digital,118420.0,2024-12-25,Proposal,False,Liam Patel,Automation Hub
+DEAL0812,FinEdge Partners,133425.0,2025-02-09,Closed,True,James Wilson,Data Lake Manager
+DEAL0813,HelixOps,57602.0,2024-10-21,Lost,False,Olivia Garcia,DevOps Accelerator
+DEAL0814,TechCorp Inc,50304.0,2025-06-20,Negotiation,False,Noah Kim,CX Insights
+DEAL0815,Polarbyte,82617.0,2024-12-19,Closed,True,Olivia Garcia,Data Lake Manager
+DEAL0816,VertexIQ,64121.0,2025-06-14,Qualification,False,Mike Chen,Automation Hub
+DEAL0817,NovaLogix,66239.0,2025-08-12,Pending,False,Priya Nair,Data Lake Manager
+DEAL0818,GreenEnergy PLC,110998.0,2024-12-01,Qualification,False,Rachel Torres,Automation Hub
+DEAL0819,Polarbyte,73961.0,2025-09-03,Lost,False,Liam Patel,Analytics Pro
+DEAL0820,DataDriven Co,101036.0,2024-10-19,Closed,True,Sarah Johnson,Data Lake Manager
+DEAL0821,BlueWave Digital,56745.0,2025-01-10,Qualification,False,Liam Patel,DevOps Accelerator
+DEAL0822,NovaLogix,14314.0,2025-03-22,Qualification,False,James Wilson,CX Insights
+DEAL0823,EduNext Systems,64988.0,2024-05-01,Qualification,False,Rachel Torres,DevOps Accelerator
+DEAL0824,VertexIQ,58506.0,2025-06-25,Qualification,False,Rachel Torres,Premium Security
+DEAL0825,PrimeVector,120000.0,2024-09-26,Closed,True,Rachel Torres,Automation Hub
+DEAL0826,RetailHub Corp,115778.0,2025-07-03,Proposal,False,Ethan Brooks,Data Lake Manager
+DEAL0827,BlueWave Digital,63772.0,2024-11-22,Prospecting,False,Ethan Brooks,Analytics Pro
+DEAL0828,EduNext Systems,64152.0,2025-08-19,Pending,False,Ava Thompson,Data Lake Manager
+DEAL0829,Zenith Data,12709.0,2025-09-05,Lost,False,Olivia Garcia,Basic Package
+DEAL0830,HelixOps,12736.0,2025-06-25,Lost,False,Mike Chen,Basic Package
+DEAL0831,BlueWave Digital,46723.0,2025-09-24,Pending,False,Sarah Johnson,CX Insights
+DEAL0832,NovaLogix,38004.0,2025-03-11,Qualification,False,Liam Patel,Premium Security
+DEAL0833,HealthPlus Group,36772.0,2024-11-13,Proposal,False,Mike Chen,DevOps Accelerator
+DEAL0834,HealthPlus Group,38708.0,2025-04-15,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0835,SynapseWare,144902.0,2025-09-30,Closed,True,Priya Nair,Enterprise Suite
+DEAL0836,Zenith Data,64885.0,2025-04-13,Qualification,False,Rachel Torres,Analytics Pro
+DEAL0837,Polarbyte,29539.0,2025-05-23,Qualification,False,Liam Patel,DevOps Accelerator
+DEAL0838,VertexIQ,38436.0,2024-07-20,Negotiation,False,Liam Patel,CX Insights
+DEAL0839,CloudNet Global,49889.0,2025-03-12,Negotiation,False,Sarah Johnson,Enterprise Suite
+DEAL0840,TechCorp Inc,129201.0,2025-03-21,Negotiation,False,Sarah Johnson,Data Lake Manager
+DEAL0841,EduNext Systems,29828.0,2024-10-15,Prospecting,False,Rachel Torres,Analytics Pro
+DEAL0842,Zenith Data,11284.0,2025-01-18,Lost,False,Priya Nair,Basic Package
+DEAL0843,EduNext Systems,28557.0,2025-08-17,Proposal,False,Priya Nair,Premium Security
+DEAL0844,NovaLogix,86195.0,2024-04-14,Qualification,False,Liam Patel,DevOps Accelerator
+DEAL0845,CloudNet Global,64922.0,2025-01-25,Lost,False,James Wilson,Premium Security
+DEAL0846,RetailHub Corp,72873.0,2025-10-30,Pending,False,James Wilson,Premium Security
+DEAL0847,TechCorp Inc,47681.0,2024-09-22,Lost,False,Olivia Garcia,Premium Security
+DEAL0848,CloudNet Global,71575.0,2025-07-31,Closed,True,Sarah Johnson,Premium Security
+DEAL0849,PrimeVector,53964.0,2025-01-14,Prospecting,False,Olivia Garcia,CX Insights
+DEAL0850,GrowthStart Up,195693.0,2025-08-14,Proposal,False,Sarah Johnson,Enterprise Suite
+DEAL0851,SynapseWare,70353.0,2024-08-02,Proposal,False,Liam Patel,Enterprise Suite
+DEAL0852,VertexIQ,13966.0,2025-01-17,Proposal,False,Rachel Torres,Basic Package
+DEAL0853,TechCorp Inc,80000.0,2024-10-12,Closed,True,Priya Nair,Analytics Pro
+DEAL0854,HelixOps,55362.0,2025-06-21,Negotiation,False,Priya Nair,CX Insights
+DEAL0855,HelixOps,74896.0,2025-06-17,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0856,GrowthStart Up,9631.0,2025-06-08,Qualification,False,Ava Thompson,Basic Package
+DEAL0857,GreenEnergy PLC,15000.0,2024-11-25,Closed,True,Priya Nair,Analytics Pro
+DEAL0858,EduNext Systems,38456.0,2024-08-09,Negotiation,False,Rachel Torres,Analytics Pro
+DEAL0859,VertexIQ,84724.0,2024-12-26,Closed,True,James Wilson,Enterprise Suite
+DEAL0860,TechCorp Inc,61332.0,2025-02-04,Proposal,False,Sarah Johnson,DevOps Accelerator
+DEAL0861,Zenith Data,6488.0,2025-08-07,Closed,True,Ava Thompson,Basic Package
+DEAL0862,HelixOps,31807.0,2024-08-29,Lost,False,Mike Chen,Premium Security
+DEAL0863,RetailHub Corp,15041.0,2025-05-24,Closed,True,Ava Thompson,Basic Package
+DEAL0864,SynapseWare,100663.0,2025-05-20,Closed,True,Sarah Johnson,Automation Hub
+DEAL0865,HealthPlus Group,15312.0,2024-08-12,Closed,True,Sarah Johnson,Basic Package
+DEAL0866,NovaLogix,120000.0,2025-04-01,Closed,True,Liam Patel,Automation Hub
+DEAL0867,TechCorp Inc,6556.0,2025-08-17,Qualification,False,Rachel Torres,Basic Package
+DEAL0868,SynapseWare,63078.0,2025-04-02,Lost,False,Olivia Garcia,Premium Security
+DEAL0869,NovaLogix,37183.0,2025-03-26,Lost,False,Rachel Torres,Automation Hub
+DEAL0870,SynapseWare,11566.0,2024-08-19,Prospecting,False,Priya Nair,Basic Package
+DEAL0871,VertexIQ,46665.0,2024-10-14,Closed,True,Liam Patel,CX Insights
+DEAL0872,SmallBiz Solutions,34818.0,2025-05-20,Qualification,False,Rachel Torres,Premium Security
+DEAL0873,Zenith Data,11816.0,2024-05-26,Proposal,False,Ava Thompson,Basic Package
+DEAL0874,Apex Dynamics,63739.0,2024-11-24,Closed,True,Ethan Brooks,Premium Security
+DEAL0875,DataDriven Co,102530.0,2024-10-17,Closed,True,Ava Thompson,Enterprise Suite
+DEAL0876,SynapseWare,32802.0,2024-08-07,Negotiation,False,Sarah Johnson,DevOps Accelerator
+DEAL0877,TechCorp Inc,9286.0,2024-11-15,Prospecting,False,Noah Kim,Basic Package
+DEAL0878,HelixOps,79087.0,2024-10-21,Proposal,False,Noah Kim,Analytics Pro
+DEAL0879,RetailHub Corp,12624.0,2025-02-23,Closed,True,Ava Thompson,Basic Package
+DEAL0880,DataDriven Co,116993.0,2024-09-03,Proposal,False,Noah Kim,Data Lake Manager
+DEAL0881,HealthPlus Group,124397.0,2025-09-27,Closed,True,Noah Kim,Enterprise Suite
+DEAL0882,SecureBank Ltd,82990.0,2025-04-16,Negotiation,False,Ava Thompson,DevOps Accelerator
+DEAL0883,NovaLogix,100127.0,2025-06-01,Closed,True,Priya Nair,Data Lake Manager
+DEAL0884,PrimeVector,172888.0,2025-02-16,Negotiation,False,Liam Patel,Enterprise Suite
+DEAL0885,SynapseWare,27400.0,2025-10-22,Pending,False,Ava Thompson,CX Insights
+DEAL0886,SynapseWare,29536.0,2024-05-10,Proposal,False,Ethan Brooks,DevOps Accelerator
+DEAL0887,TechCorp Inc,10646.0,2025-01-21,Closed,True,Mike Chen,Basic Package
+DEAL0888,PrimeVector,39023.0,2025-09-14,Lost,False,Noah Kim,CX Insights
+DEAL0889,HelixOps,63827.0,2024-11-25,Qualification,False,Noah Kim,Enterprise Suite
+DEAL0890,SynapseWare,57899.0,2024-10-24,Lost,False,Ethan Brooks,Analytics Pro
+DEAL0891,RetailHub Corp,83535.0,2025-09-05,Closed,True,Ava Thompson,Data Lake Manager
+DEAL0892,Polarbyte,76550.0,2024-12-20,Closed,True,Olivia Garcia,Data Lake Manager
+DEAL0893,GrowthStart Up,65617.0,2024-06-26,Prospecting,False,Mike Chen,DevOps Accelerator
+DEAL0894,CloudNet Global,15143.0,2024-10-18,Negotiation,False,Priya Nair,Analytics Pro
+DEAL0895,SmallBiz Solutions,122025.0,2025-06-16,Proposal,False,Rachel Torres,Data Lake Manager
+DEAL0896,BlueWave Digital,43182.0,2025-07-23,Closed,True,Mike Chen,DevOps Accelerator
+DEAL0897,GreenEnergy PLC,84308.0,2024-11-24,Closed,True,James Wilson,Automation Hub
+DEAL0898,GreenEnergy PLC,18962.0,2024-08-26,Prospecting,False,Ava Thompson,Basic Package
+DEAL0899,GrowthStart Up,61975.0,2024-10-21,Prospecting,False,Liam Patel,Analytics Pro
+DEAL0900,SynapseWare,194353.0,2025-05-29,Proposal,False,Ava Thompson,Enterprise Suite
+DEAL0901,HelixOps,85382.0,2025-09-28,Negotiation,False,Sarah Johnson,Premium Security
+DEAL0902,VertexIQ,28831.0,2024-12-07,Closed,True,Noah Kim,CX Insights
+DEAL0903,GrowthStart Up,42760.0,2025-05-24,Proposal,False,Liam Patel,Premium Security
+DEAL0904,BlueWave Digital,96074.0,2025-09-13,Pending,False,Olivia Garcia,Data Lake Manager
+DEAL0905,NovaLogix,32930.0,2024-08-21,Proposal,False,Priya Nair,Analytics Pro
+DEAL0906,BlueWave Digital,35481.0,2025-05-14,Negotiation,False,Olivia Garcia,DevOps Accelerator
+DEAL0907,PrimeVector,116946.0,2024-11-15,Qualification,False,James Wilson,Automation Hub
+DEAL0908,Polarbyte,80000.0,2025-06-17,Closed,True,Priya Nair,Analytics Pro
+DEAL0909,DataDriven Co,140971.0,2024-10-23,Closed,True,Rachel Torres,Data Lake Manager
+DEAL0910,CloudNet Global,123107.0,2025-06-06,Proposal,False,Noah Kim,Data Lake Manager
+DEAL0911,PrimeVector,72719.0,2025-08-07,Pending,False,Priya Nair,DevOps Accelerator
+DEAL0912,GrowthStart Up,12836.0,2024-04-15,Qualification,False,Sarah Johnson,CX Insights
+DEAL0913,SmallBiz Solutions,21524.0,2025-08-09,Negotiation,False,James Wilson,CX Insights
+DEAL0914,FinEdge Partners,46094.0,2025-05-09,Lost,False,Rachel Torres,Automation Hub
+DEAL0915,PrimeVector,117369.0,2025-03-08,Proposal,False,Sarah Johnson,Enterprise Suite
+DEAL0916,SynapseWare,150000.0,2024-08-12,Closed,True,Mike Chen,Data Lake Manager
+DEAL0917,RetailHub Corp,63654.0,2024-08-30,Proposal,False,Noah Kim,Analytics Pro
+DEAL0918,Apex Dynamics,115824.0,2025-08-15,Proposal,False,Liam Patel,Automation Hub
+DEAL0919,PrimeVector,56901.0,2025-09-22,Pending,False,Sarah Johnson,CX Insights
+DEAL0920,Polarbyte,105887.0,2025-03-09,Proposal,False,Ava Thompson,Enterprise Suite
+DEAL0921,CloudNet Global,74735.0,2024-11-12,Lost,False,Olivia Garcia,Analytics Pro
+DEAL0922,EduNext Systems,65865.0,2025-03-18,Qualification,False,Ava Thompson,Analytics Pro
+DEAL0923,HealthPlus Group,29760.0,2025-03-25,Qualification,False,Noah Kim,Premium Security
+DEAL0924,BlueWave Digital,11180.0,2025-08-22,Prospecting,False,Priya Nair,Basic Package
+DEAL0925,HealthPlus Group,106037.0,2025-07-28,Closed,True,Olivia Garcia,Automation Hub
+DEAL0926,SynapseWare,25739.0,2024-10-29,Negotiation,False,Rachel Torres,Automation Hub
+DEAL0927,Polarbyte,80292.0,2025-09-21,Pending,False,Sarah Johnson,Enterprise Suite
+DEAL0928,SecureBank Ltd,89297.0,2024-10-01,Qualification,False,Ethan Brooks,Automation Hub
+DEAL0929,HelixOps,77717.0,2025-06-30,Lost,False,Mike Chen,Analytics Pro
+DEAL0930,PrimeVector,47949.0,2025-03-04,Closed,True,Noah Kim,Premium Security
+DEAL0931,CloudNet Global,43271.0,2025-08-16,Closed,True,James Wilson,CX Insights
+DEAL0932,NovaLogix,60566.0,2024-10-28,Closed,True,Ethan Brooks,Analytics Pro
+DEAL0933,Polarbyte,68479.0,2025-02-21,Qualification,False,Noah Kim,Data Lake Manager
+DEAL0934,CloudNet Global,19153.0,2025-06-07,Prospecting,False,Ava Thompson,DevOps Accelerator
+DEAL0935,Polarbyte,74277.0,2024-11-08,Lost,False,Olivia Garcia,Analytics Pro
+DEAL0936,NovaLogix,45825.0,2025-09-12,Closed,True,Liam Patel,Analytics Pro
+DEAL0937,PrimeVector,11322.0,2025-01-13,Qualification,False,Priya Nair,Basic Package
+DEAL0938,HelixOps,175493.0,2024-09-14,Qualification,False,Noah Kim,Enterprise Suite
+DEAL0939,SmallBiz Solutions,90000.0,2025-01-26,Closed,True,Priya Nair,DevOps Accelerator
+DEAL0940,SecureBank Ltd,35992.0,2024-04-24,Negotiation,False,Mike Chen,Analytics Pro
+DEAL0941,SecureBank Ltd,89888.0,2025-09-25,Qualification,False,James Wilson,Premium Security
+DEAL0942,GrowthStart Up,71685.0,2024-07-25,Negotiation,False,James Wilson,Analytics Pro
+DEAL0943,DataDriven Co,54373.0,2025-07-21,Prospecting,False,Sarah Johnson,CX Insights
+DEAL0944,SecureBank Ltd,61478.0,2025-08-25,Negotiation,False,Mike Chen,DevOps Accelerator
+DEAL0945,PrimeVector,86659.0,2025-01-18,Proposal,False,Mike Chen,Enterprise Suite
+DEAL0946,BlueWave Digital,39736.0,2025-05-23,Closed,True,Liam Patel,Analytics Pro
+DEAL0947,NovaLogix,71011.0,2024-07-16,Prospecting,False,Sarah Johnson,DevOps Accelerator
+DEAL0948,PrimeVector,56125.0,2025-06-03,Prospecting,False,Sarah Johnson,CX Insights
+DEAL0949,SecureBank Ltd,17385.0,2025-08-17,Proposal,False,Ethan Brooks,Basic Package
+DEAL0950,Polarbyte,9748.0,2024-11-28,Negotiation,False,Mike Chen,Basic Package
+DEAL0951,SynapseWare,34048.0,2024-09-06,Closed,True,Liam Patel,Automation Hub
+DEAL0952,VertexIQ,55301.0,2025-09-01,Proposal,False,Rachel Torres,CX Insights
+DEAL0953,Apex Dynamics,55124.0,2025-07-25,Closed,True,Noah Kim,Analytics Pro
+DEAL0954,EduNext Systems,108105.0,2025-05-08,Prospecting,False,Ethan Brooks,Automation Hub
+DEAL0955,GrowthStart Up,185103.0,2025-05-11,Negotiation,False,Sarah Johnson,Enterprise Suite
+DEAL0956,PrimeVector,190134.0,2024-08-25,Qualification,False,Noah Kim,Enterprise Suite
+DEAL0957,CloudNet Global,9992.0,2025-03-01,Qualification,False,James Wilson,Basic Package
+DEAL0958,DataDriven Co,54331.0,2025-08-28,Pending,False,Rachel Torres,CX Insights
+DEAL0959,GreenEnergy PLC,48939.0,2025-01-17,Qualification,False,Mike Chen,Premium Security
+DEAL0960,PrimeVector,27128.0,2024-06-17,Negotiation,False,Mike Chen,Premium Security
+DEAL0961,SecureBank Ltd,87806.0,2024-10-24,Closed,True,Priya Nair,Automation Hub
+DEAL0962,Zenith Data,11443.0,2025-06-23,Closed,True,Ava Thompson,Basic Package
+DEAL0963,RetailHub Corp,76810.0,2025-05-24,Proposal,False,Mike Chen,Data Lake Manager
+DEAL0964,GreenEnergy PLC,106201.0,2025-07-23,Negotiation,False,Ethan Brooks,Automation Hub
+DEAL0965,Polarbyte,77067.0,2024-10-31,Prospecting,False,Priya Nair,DevOps Accelerator
+DEAL0966,BlueWave Digital,67774.0,2024-11-13,Proposal,False,Rachel Torres,Premium Security
+DEAL0967,RetailHub Corp,122107.0,2025-01-23,Prospecting,False,Liam Patel,Enterprise Suite
+DEAL0968,NovaLogix,72118.0,2025-05-18,Prospecting,False,Ava Thompson,Automation Hub
+DEAL0969,EduNext Systems,76373.0,2024-09-30,Proposal,False,Ava Thompson,DevOps Accelerator
+DEAL0970,FinEdge Partners,7879.0,2025-07-11,Qualification,False,Rachel Torres,Basic Package
+DEAL0971,SecureBank Ltd,32251.0,2025-07-16,Negotiation,False,Sarah Johnson,Analytics Pro
+DEAL0972,Zenith Data,121297.0,2024-08-12,Closed,True,Olivia Garcia,Enterprise Suite
+DEAL0973,Zenith Data,29551.0,2024-09-04,Closed,True,James Wilson,CX Insights
+DEAL0974,PrimeVector,184597.0,2025-01-09,Qualification,False,Noah Kim,Enterprise Suite
+DEAL0975,DataDriven Co,45195.0,2024-11-02,Closed,True,Ethan Brooks,DevOps Accelerator
+DEAL0976,Zenith Data,36869.0,2025-06-10,Closed,True,Priya Nair,CX Insights
+DEAL0977,HelixOps,42460.0,2025-02-07,Closed,True,Noah Kim,Premium Security
+DEAL0978,HelixOps,11500.0,2025-03-30,Lost,False,Sarah Johnson,Basic Package
+DEAL0979,Polarbyte,37673.0,2024-08-16,Closed,True,Rachel Torres,Analytics Pro
+DEAL0980,HealthPlus Group,85024.0,2025-02-16,Closed,True,Rachel Torres,Premium Security
+DEAL0981,SmallBiz Solutions,83373.0,2024-09-30,Prospecting,False,James Wilson,Premium Security
+DEAL0982,FinEdge Partners,48375.0,2025-08-31,Lost,False,Ethan Brooks,DevOps Accelerator
+DEAL0983,HelixOps,17805.0,2025-03-05,Negotiation,False,Ethan Brooks,Analytics Pro
+DEAL0984,SynapseWare,60000.0,2025-02-04,Closed,True,Sarah Johnson,CX Insights
+DEAL0985,HelixOps,124953.0,2025-06-19,Negotiation,False,Priya Nair,Enterprise Suite
+DEAL0986,PrimeVector,55032.0,2024-12-10,Closed,True,Olivia Garcia,Automation Hub
+DEAL0987,CloudNet Global,69369.0,2024-09-10,Prospecting,False,Olivia Garcia,Premium Security
+DEAL0988,Apex Dynamics,13465.0,2025-01-18,Prospecting,False,James Wilson,Basic Package
+DEAL0989,VertexIQ,35127.0,2024-10-14,Qualification,False,Ava Thompson,CX Insights
+DEAL0990,SynapseWare,171553.0,2025-05-13,Qualification,False,Rachel Torres,Enterprise Suite
+DEAL0991,FinEdge Partners,20052.0,2025-01-12,Lost,False,James Wilson,Analytics Pro
+DEAL0992,CloudNet Global,44498.0,2025-04-24,Qualification,False,Olivia Garcia,Premium Security
+DEAL0993,BlueWave Digital,15831.0,2025-10-03,Pending,False,Ethan Brooks,Basic Package
+DEAL0994,VertexIQ,12889.0,2024-05-30,Proposal,False,James Wilson,Basic Package
+DEAL0995,RetailHub Corp,73857.0,2025-09-10,Qualification,False,Sarah Johnson,Premium Security
+DEAL0996,Zenith Data,54467.0,2024-12-13,Closed,True,Rachel Torres,Premium Security
+DEAL0997,Zenith Data,87193.0,2025-08-23,Negotiation,False,Rachel Torres,Premium Security
+DEAL0998,FinEdge Partners,200000.0,2025-07-09,Closed,True,Rachel Torres,Enterprise Suite
+DEAL0999,EduNext Systems,51279.0,2025-09-13,Qualification,False,Mike Chen,CX Insights
+DEAL1000,VertexIQ,44438.0,2025-08-16,Pending,False,Ava Thompson,Analytics Pro

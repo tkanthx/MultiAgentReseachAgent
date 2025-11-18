@@ -1,0 +1,19 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.pythonProjects": [
+        {
+            "path": "project1_singleagent",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "project2_multiagent",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ],
+    "python.envFile": "/Users/tarunkanth/Documents/latest/.env",
+    "program": "/Users/tarunkanth/Documents/latest/project2_multiagent/main.py",
+    "cwd": "/Users/tarunkanth/Documents/latest/project2_multiagent"
+
+}

@@ -1,0 +1,28 @@
+# requirements.txt
+# List of dependencies required to run the multi-agent research workflow
+# Install with: pip install -r requirements.txt
+
+langchain>=0.2.0
+langgraph>=0.1.0
+langchain-openai>=0.1.0
+langchain-tavily>=0.1.0
+langchain-experimental>=0.3.0
+langchain-pinecone
+
+datasets
+
+matplotlib == 3.10.3
+pyarrow < 19
+setuptools < 81
+pandas==2.2.2
+
+# --- Postgres (choose binary to avoid local build toolchain) ---
+psycopg2-binary>=2.9.9,<3
+SQLAlchemy>=2.0.25,<3
+
+pinecone
+openai>=1.40.0,<2
+tqdm>=4.66.4,<5
+python-dotenv>=1.0.1,<2
+
+langchain-mcp-adapters

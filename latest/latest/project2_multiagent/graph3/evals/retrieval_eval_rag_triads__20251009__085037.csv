@@ -1,0 +1,31 @@
+example_id,question,precision@4,recall@4,gold_count,retrieved_count
+feca722e-7855-4456-9b66-61e0de7889b7,What former Los Angeles Lakers majority owner is the father of Jeanie Marie Buss?,0.75,0.75,4,4
+46a5ca5c-7430-4563-ac0b-74c4b7fbbf85,Where is stadium that was named after Rodney Cline Carew?,0.75,0.75,4,4
+ada7d935-9daa-430b-b5a2-f7b350ceeb94,"What is the capacity of the Stadium, other than Kauffman Stadium, designed by Charles Deaton ? ",0.5,0.5,4,4
+5a3ff330-a0b6-4983-91cd-e9a13b46a953,Which country is the firm that owns Babycham located?,0.5,0.5,4,4
+7d2a7601-abeb-4c75-9a80-ed9cdfeea5fd,What is the prefix given to the end of the name to avoid confusion for the winner of the 1996 Record of the Year Grammy?,0.0,0.0,4,4
+25384c1e-9ae8-4460-bef9-8e383957219f, John DiMaggio voices the character Shnitzel on Cartoon Network series created by who?,0.75,0.75,4,4
+36cb1325-ef1f-4c87-8927-c2fdc7b364ab,Ghostkeeper's plot is inspired by a legend that lends its name to what type of medical condition?,0.5,0.5,4,4
+a32705a0-723b-4a0c-8b54-a940d91540a7,"What was the island, on which Marinelli Glacier is located, formerly known as?",0.5,0.5,4,4
+dd37cb8f-e242-403f-b499-8f1e83ba5388,"What was the previous name of the hotel Bill Cosby recorded his comedy album, For Adults Only, in?",1.0,1.0,4,4
+3a3b7266-691b-435c-9fd4-c1a729f3e5b2,What is Old Orchard Shopping Center currently called?,0.75,0.75,4,4
+20a70d12-55a8-4682-933e-779c238b9e39,Are Trent Edwards and Lucy Saroyan both football players?,0.5,0.5,4,4
+2be9ee0b-a9d9-476e-9b38-e2e321575fb0,Which guitarist that played on the LP Street Survivors and was a member of an American Southern Rock band from May 1976 until his death Oct 1977?,0.75,0.75,4,4
+26ac8637-6667-435a-8943-a3735b7e0ca8,Has Stefan Edberg won more events than  Édouard Roger-Vasselin?,1.0,1.0,4,4
+f9d515a0-8365-413f-9b55-68f69db5fe2e,Who is a winner of the 2013 6 Hours of Silverstone a co-commentator for?,1.0,1.0,4,4
+60ad5666-7a2c-4c14-91bc-cd4b2f00c3e8,During which period the sedan variant of the Volvo V50 car was manufactured?,0.75,0.75,4,4
+1862e834-bc8c-4890-bc7d-edc962cf3117,"What single was released by a American country singer, songwriter and multi-instrumentalist on MCA Nashville in 2000?",0.5,0.5,4,4
+a3684808-b2c4-4dc0-a6e9-99560e0fd0fc,What book did the president and CEO of Tracinda Corporation buy?,0.75,0.75,4,4
+b83aa670-51ad-4a46-9ac6-6d1a9a2f1e4b,"Horace Brindley played for what professional association football club that is based in the seaside town of Blackpool, Lancashire, England?",0.75,0.75,4,4
+eaf9d6ab-f670-4b54-94dc-a3044615c4bf,What is the estimated population of the city in which the suburb of Beaumont is located ?,0.75,0.75,4,4
+ed5ef48e-5d30-405d-9b95-289a255525b1,"Who was the first Russian composer to make a lasting impression internationally, Alessandro Scarlatti or Pyotr Ilyich Tchaikovsky?",0.75,0.75,4,4
+7fda564c-f85e-4c6a-8d63-d3d5066be435,"Who has lived longer in the USA, Ulli Lommel or Benjamin Stoloff?",0.5,0.5,4,4
+eadd380b-1a32-424d-a8c8-78ddc47792ae,Where are Catcha Lake and Hedley Mascot Mine located?,0.75,0.75,4,4
+03fea7fd-c30f-4d60-b21d-ad3b53af135a, No. 3 Elementary Flying Training School RAAF operated at an Airport during World War 2 that is closest to Which city center in Australia?,1.0,1.0,4,4
+5b971db1-03df-4880-999d-1dfa6f73a5f0,The king deposed in the Glorious Revolution of 1688 was supported by the grandson of what Viscount Barnewall?,0.5,0.5,4,4
+065b516f-96a9-4b22-90e3-37ce9ee6ca5a,Are both American bands The Four Seasons and Local H popular around the Beatles were around?,0.5,0.5,4,4
+d69a2aea-1c76-45e0-9f8a-42f02a332e20,"In what year did the man who shot the Chris Stockley, of The Dingoes, die?",0.5,0.5,4,4
+372c6a42-f207-456a-b8e3-769cb773d2f6,"Which genus of flowering plant is found in an environment further south, Crocosmia or Cimicifuga?",0.75,0.75,4,4
+63c79508-6bf8-4918-9b48-5b1ece3a9f0a,What star of Parks and Recreation appeared in November?,0.5,0.5,4,4
+d6a528ec-b339-46c2-9e71-5a9c4582cff6,whiich Australian racing driver won the 44-lap race for the Red Bull Racing team?,0.75,0.75,4,4
+e57cdf99-492c-4f49-b547-c7a474b3185f,"In what school district is Governor John R. Rogers High School, named after John Rankin Rogers, located?",1.0,1.0,4,4
