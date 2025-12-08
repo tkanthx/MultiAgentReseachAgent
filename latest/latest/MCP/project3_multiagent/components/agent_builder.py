@@ -14,10 +14,17 @@ from MCP.project3_multiagent.components.tools_builder import _normalize, build_l
 from MCP.project3_multiagent.configs.agent import GATEWAY_URL  # Import config and logger
 
  # Import tool builder
-from utils.logger import logger
+from MCP.project3_multiagent.utils.logger import logger
 
 # Initialize LLM (shared across agents)
-llm = ChatOpenAI(model="gpt-4o")
+# Note: Rate limiting is applied at the orchestration layer (nodes.py)
+# to avoid compatibility issues with LangGraph's create_react_agent
+llm = ChatOpenAI(
+    model="gpt-4o",
+    max_retries=3,  # Built-in OpenAI retry
+    request_timeout=60,
+)
+logger.info("Agent builder LLM initialized")
 
 
 async def build_agent_from_gateway(

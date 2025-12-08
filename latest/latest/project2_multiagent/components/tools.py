@@ -6,13 +6,12 @@ from typing import Annotated
 import psycopg2
 from openai import OpenAI
 
-import pinecone
 from langchain_core.tools import tool
 from langchain_tavily import TavilySearch
 from langchain_experimental.utilities import PythonREPL
-from pinecone import Pinecone
+from pinecone.grpc import PineconeGRPC as Pinecone
 
-from project1_singleagent.serve import logger
+from project2_multiagent.utils.logger import logger
 
 openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 pc = Pinecone(api_key=os.getenv("PINECONE_API_KEY"))
@@ -56,11 +55,11 @@ def postgres_tool(query: str) -> str:
     """Run a SQL query against the sales_deals Postgres database."""
     try:
         conn = psycopg2.connect(
-            host=os.getenv("PGHOST", "localhost"),
+            host=os.getenv("PGHOST", "database-1.c8fwu0uo82lj.us-east-1.rds.amazonaws.com"),
             port=os.getenv("PGPORT", 5432),
             dbname=os.getenv("PGDATABASE", "postgres"),
-            user=os.getenv("PGUSER", "tarunkanth"),
-            #password=os.getenv("PGPASSWORD", "root@123"),
+            user=os.getenv("PGUSER", "postgres"),
+            password=os.getenv("PGPASSWORD", "postgres")
         )
         with conn.cursor() as cur:
             cur.execute(query)

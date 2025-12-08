@@ -1,7 +1,7 @@
 # nodes.py
 from typing import Literal
 from langgraph.types import Command
-from langchain.schema import HumanMessage
+from langchain_core.messages import HumanMessage
 from project2_multiagent.components.state import State
 from project2_multiagent.components.prompts import plan_prompt, executor_prompt
 from project2_multiagent.components.agents import web_search_agent, chart_agent, chart_summary_agent , internal_data_agent
@@ -9,7 +9,7 @@ from langchain_openai import ChatOpenAI
 import json
 from typing import Dict, Any
 
-from project1_singleagent.serve import logger
+from project2_multiagent.utils.logger import logger
 
 # Specialized LLM for planning and execution decisions, using o3 model with JSON output enforcement
 logger.debug("Initializing reasoning_llm with o3 model")

@@ -1,4 +1,11 @@
 from langgraph.graph import START, StateGraph, END
+import sys
+from pathlib import Path
+
+# Add parent directories to path for imports
+# This adds .../latest/latest/ to the path so imports like "from MCP.project3_multiagent..." work
+sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
+
 from MCP.project3_multiagent.components.nodes import (
     planner_node,
     executor_node,

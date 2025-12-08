@@ -11,19 +11,19 @@ docker buildx build --platform linux/amd64 --output type=docker --provenance=fal
 docker run -p 8080:8080 lambda_repl_chart_code_exe_tool:latest
 
 # 4 Tag for ECR (replace with your account + region)
-docker tag lambda_repl_chart_code_exe_tool:latest 107282186797.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest
+docker tag lambda_repl_chart_code_exe_tool:latest 151973317735.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest
 
 # 5 Push to ECR
 aws ecr get-login-password --region us-east-1 \
-  | docker login --username AWS --password-stdin 107282186797.dkr.ecr.us-east-1.amazonaws.com
+  | docker login --username AWS --password-stdin 151973317735.dkr.ecr.us-east-1.amazonaws.com
 
-docker push 107282186797.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest
+docker push 151973317735.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest
 
 aws lambda create-function \
   --function-name mcp-repl-chart-code-exe-tool \
   --package-type Image \
-  --code ImageUri=107282186797.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest \
-  --role arn:aws:iam::107282186797:role/lambda-mcp-postgres-sql-role \
+  --code ImageUri=151973317735.dkr.ecr.us-east-1.amazonaws.com/lambda_repl_chart_code_exe_tool:latest \
+  --role arn:aws:iam::151973317735:role/lambda-mcp-postgres-sql-role \
   --architectures x86_64 \
   --timeout 30 --memory-size 512 \
   --image-config '{"Command":["app.handler"]}'

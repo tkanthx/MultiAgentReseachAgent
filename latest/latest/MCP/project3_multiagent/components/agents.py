@@ -310,9 +310,9 @@
 
 from langchain_tavily import TavilySearch  # For tavily tool (if used directly)
 from MCP.project3_multiagent.components.agent_builder import build_sync_agent  # Import agent builder
-from components.prompts import agent_system_prompt  # Assuming this exists
-from configs.prompts import DATA_RESEARCHER_PROMPT  # Assuming this exists
-from utils.logger import logger
+from MCP.project3_multiagent.components.prompts import agent_system_prompt  # Assuming this exists
+from MCP.project3_multiagent.mcp.prompts import DATA_RESEARCHER_PROMPT  # Import from mcp.prompts
+from MCP.project3_multiagent.utils.logger import logger
 
 # Initialize Tavily tool (if needed directly; otherwise, used via gateway)
 tavily_tool = TavilySearch(max_results=5)

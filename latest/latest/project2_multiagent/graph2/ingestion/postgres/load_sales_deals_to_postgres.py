@@ -25,7 +25,7 @@ logging.basicConfig(
 log = logging.getLogger("sales-deals-loader")
 
 DDL = """
-CREATE TABLE IF NOT EXISTS public.sales_deals (
+CREATE TABLE IF NOT EXISTS sales.sales_deals (
     deal_id        VARCHAR(32) PRIMARY KEY,
     customer_name  VARCHAR(255) NOT NULL,
     deal_value     NUMERIC(12,2) NOT NULL,
@@ -50,11 +50,11 @@ CREATE TABLE IF NOT EXISTS public.sales_deals (
 def connect():
     log.debug("Connecting to Postgres...")
     return psycopg2.connect(
-        host=os.getenv("PGHOST", "localhost"),
+        host=os.getenv("PGHOST", "database-1.c8fwu0uo82lj.us-east-1.rds.amazonaws.com"),
         port=int(os.getenv("PGPORT", "5432")),
         dbname=os.getenv("PGDATABASE", "postgres"),
-        user=os.getenv("PGUSER", "tarunkanth")
-        #password=os.getenv("PGPASSWORD", "Root#1234")
+        user=os.getenv("PGUSER", "postgres"),
+        password=os.getenv("PGPASSWORD", "postgres")
     )
 
 
@@ -65,7 +65,7 @@ def copy_via_stream(conn, df: pd.DataFrame):
     buf.seek(0)
     with conn.cursor() as cur:
         cur.copy_expert(
-            sql="""COPY public.sales_deals (deal_id, customer_name, deal_value, close_date, sales_stage, win_status, sales_rep, product_line)
+            sql="""COPY sales.sales_deals (deal_id, customer_name, deal_value, close_date, sales_stage, win_status, sales_rep, product_line)
                    FROM STDIN WITH (FORMAT CSV)""",
             file=buf
         )
@@ -126,4 +126,4 @@ def main(csv_path: str):
         log.info("Closed database connection")
 
 if __name__ == "__main__":
-    main("./data/sales_deals_1000.csv")
+    main("/mnt/c/Users/tarun.kanth/projects/MultiAgentReseachAgent/latest/latest/project2_multiagent/graph2/ingestion/postgres/data/sales_deals_1000.csv")

@@ -1,8 +1,8 @@
 # graph3_main.py
 import logging
-from langchain.schema import HumanMessage
-from graph import build_graph
-from project1_singleagent.serve import logger
+from langchain_core.messages import HumanMessage
+from project2_multiagent.graph2.graph import build_graph
+from project2_multiagent.utils.logger import logger
 
 # Compiles the workflow graph once at module load
 logger.info("Building and compiling the workflow graph")

@@ -1,0 +1,14 @@
+{
+  "Version":"2012-10-17",
+  "Statement":[
+    {
+      "Effect":"Allow",
+      "Action":[ "lambda:InvokeFunction" ],
+      "Resource":[
+        "arn:aws:lambda:us-east-1:151973317735:function:mcp-postgres-tool",
+        "arn:aws:lambda:us-east-1:151973317735:function:mcp-repl-chart-code-exe-tool",
+        "arn:aws:lambda:us-east-1:151973317735:function:mcp-vector-db-tool"
+      ]
+    }
+  ]
+}

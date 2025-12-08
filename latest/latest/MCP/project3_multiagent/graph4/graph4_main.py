@@ -1,7 +1,14 @@
 # graph3_main.py
 import asyncio
 import logging
-from langchain.schema import HumanMessage
+import sys
+from pathlib import Path
+from langchain_core.messages import HumanMessage
+
+# Add parent directories to path for imports
+# This adds .../latest/latest/ to the path so imports like "from MCP.project3_multiagent..." work
+sys.path.insert(0, str(Path(__file__).parent.parent.parent.parent))
+
 from graph import build_graph
 from project1_singleagent.serve import logger
 
@@ -32,7 +39,11 @@ async def run_query(query: str,
         "enabled_agents": enabled_agents,
     }
     logger.debug("Invoking graph with initialized state")
-    result = await graph.ainvoke(state)
+    
+    # Configure recursion limit to prevent infinite loops
+    config = {"recursion_limit": 50}
+    
+    result = await graph.ainvoke(state, config=config)
     final_answer = result["final_answer"]
     logger.debug(f"Graph invocation completed. Final answer length: {len(final_answer)} characters")
     logger.info(f"Processed query: '{query}'")

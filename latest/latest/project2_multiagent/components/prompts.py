@@ -3,13 +3,13 @@ import json
 from typing import Dict, Any
 
 
-from langchain.schema import HumanMessage, SystemMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 
 from project2_multiagent.configs.agent import MAX_REPLANS
-from project1_singleagent.serve import logger
+from project2_multiagent.utils.logger import logger
 from project2_multiagent.utils.agent import format_agent_list_for_planning, format_agent_guidelines_for_planning, _get_enabled_agents, \
     format_agent_guidelines_for_executor
-from langchain.prompts import PromptTemplate
+from langchain_core.prompts import PromptTemplate
 
 
 
@@ -182,7 +182,7 @@ def executor_prompt(state: dict) -> HumanMessage:
     enabled_agents = [a for a in _get_enabled_agents(state) if
                     #   a in ['web_researcher', "data_researcher", 'chart_generator', 'chart_summarizer',
                         # a in ['web_researcher', 'chart_generator', 'chart_summarizer',
-                            'synthesizer']] + ['planner']
+                            'synthesizer'] + ['planner']
 
     executor_prompt_text = f"""
             You are the **executor** in a multi‑agent system with these agents:

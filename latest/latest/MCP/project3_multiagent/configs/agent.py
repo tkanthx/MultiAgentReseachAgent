@@ -65,5 +65,5 @@ AWS_BEDROCK_SERVICE_NAME = "bedrock-agentcore"
 # Gateway URL for MCP (Managed Control Plane) with fallback
 GATEWAY_URL = os.getenv(
     "MCP_GATEWAY_URL",
-    "https://research-assistant-mcp-noeiqjupep.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
+    "https://research-assistant-mcp-ucgvtghegp.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
 )

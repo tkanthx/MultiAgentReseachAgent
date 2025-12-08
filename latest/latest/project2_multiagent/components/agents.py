@@ -5,7 +5,7 @@ from langchain_openai import ChatOpenAI
 from project2_multiagent.components.prompts import agent_system_prompt, get_prompt_template
 from project2_multiagent.components.tools import tavily_tool, python_repl_tool, postgres_tool, vector_tool
 from project2_multiagent.configs.prompts import DATA_RESEARCHER_PROMPT
-from project1_singleagent.serve import logger
+from project2_multiagent.utils.logger import logger
 
 # Global LLM instance for all ReAct agents, using GPT-4o for reasoning and tool use
 logger.debug("Initializing global LLM instance with GPT-4o")

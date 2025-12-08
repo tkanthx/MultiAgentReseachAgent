@@ -11,13 +11,13 @@ docker buildx build --platform linux/amd64 --output type=docker --provenance=fal
 docker run -p 8080:8080 lambda_postgres_sql:latest
 
 # 4 Tag for ECR (replace with your account + region)
-docker tag lambda_postgres_sql:latest 107282186797.dkr.ecr.us-east-1.amazonaws.com/lambda_mcp_postgres_tool:latest
+docker tag lambda_postgres_sql:latest 151973317735.dkr.ecr.us-east-1.amazonaws.com/lambda_mcp_postgres_tool:latest
 
 # 5 Push to ECR
 aws ecr get-login-password --region us-east-1 \
-  | docker login --username AWS --password-stdin 107282186797.dkr.ecr.us-east-1.amazonaws.com
+  | docker login --username AWS --password-stdin 151973317735.dkr.ecr.us-east-1.amazonaws.com
 
-docker push 107282186797.dkr.ecr.us-east-1.amazonaws.com/lambda_mcp_postgres_tool:latest
+docker push 151973317735.dkr.ecr.us-east-1.amazonaws.com/lambda_mcp_postgres_tool:latest
 
 aws lambda create-function \
   --function-name mcp-postgres-tool \

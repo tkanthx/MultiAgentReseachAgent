@@ -31,11 +31,11 @@ def postgres_tool(query: str) -> str:
         logger.debug("DB creds fetched: %s", db_creds)
         print("db_creds",db_creds)
         conn = psycopg2.connect(
-            host=db_creds.get('host', 'localhost'),
+            host=db_creds.get('host', 'database-1.c8fwu0uo82lj.us-east-1.rds.amazonaws.com'),
             port=db_creds.get('port', 5432),
             dbname=db_creds.get('dbname', 'postgres'),
-            user=db_creds.get('username', 'root'),
-            password=db_creds.get('password', 'root@123'),
+            user=db_creds.get('username', 'postgres'),
+            password=db_creds.get('password', 'postgres'),
         )
         logger.debug("Postgres connection established")
         with conn.cursor() as cur:

@@ -3,7 +3,7 @@ import json
 from typing import Dict, Any
 
 
-from langchain.schema import HumanMessage, SystemMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 
 from MCP.project3_multiagent.configs.agent import MAX_REPLANS
 from project1_singleagent.serve import logger
@@ -241,7 +241,7 @@ def executor_prompt(state: dict) -> HumanMessage:
 
 import boto3
 from botocore.exceptions import ClientError
-from  prompts import DATA_RESEARCHER_PROMPT  # Assuming this import exists for the external prompt
+from MCP.project3_multiagent.mcp.prompts import DATA_RESEARCHER_PROMPT  # Assuming this import exists for the external prompt
 # Initialize Bedrock Agent client (change region if needed)
 bedrock_client = boto3.client('bedrock-agent', region_name='us-east-1')  # Or your preferred region
 

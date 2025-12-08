@@ -1,6 +1,6 @@
 # state.py
 from typing import TypedDict, Annotated, Any
-from langchain.schema import BaseMessage
+from langchain_core.messages import BaseMessage
 import operator
 
 

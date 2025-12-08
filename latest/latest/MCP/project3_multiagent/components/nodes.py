@@ -1,7 +1,7 @@
 # nodes.py
 from typing import Literal
 from langgraph.types import Command
-from langchain.schema import HumanMessage
+from langchain_core.messages import HumanMessage
 from MCP.project3_multiagent.components.state import State
 from MCP.project3_multiagent.components.prompts import plan_prompt, executor_prompt
 from MCP.project3_multiagent.components.agents import web_search_agent, chart_agent, chart_summary_agent, internal_data_agent
@@ -10,19 +10,44 @@ import json
 from typing import Dict, Any
 
 from project1_singleagent.serve import logger
+from MCP.project3_multiagent.utils.rate_limiter import ThrottledLLM
+
+# Import rate limiting configuration
+try:
+    from MCP.project3_multiagent.configs.rate_limits import ENABLE_RATE_LIMITING
+except ImportError:
+    ENABLE_RATE_LIMITING = True  # Default to enabled if config not found
 
 # Specialized LLM for planning and execution decisions, using o3 model with JSON output enforcement
 logger.debug("Initializing reasoning_llm with o3 model")
-reasoning_llm = ChatOpenAI(
+_reasoning_llm = ChatOpenAI(
     model="o3",
     model_kwargs={"response_format": {"type": "json_object"}},
+    max_retries=3,
+    request_timeout=60,
 )
-logger.info("Reasoning LLM initialized successfully")
+# Wrap with rate limiter if enabled
+if ENABLE_RATE_LIMITING:
+    reasoning_llm = ThrottledLLM(_reasoning_llm, max_retries=5, delay=2.0)
+    logger.info("Reasoning LLM initialized successfully with rate limiting enabled")
+else:
+    reasoning_llm = _reasoning_llm
+    logger.info("Reasoning LLM initialized successfully (rate limiting disabled)")
 
 # Standard LLM for synthesis and summarization tasks
 logger.debug("Initializing standard llm with gpt-4o")
-llm = ChatOpenAI(model="gpt-4o")
-logger.info("Standard LLM initialized successfully")
+_llm = ChatOpenAI(
+    model="gpt-4o",
+    max_retries=3,
+    request_timeout=60,
+)
+# Wrap with rate limiter if enabled
+if ENABLE_RATE_LIMITING:
+    llm = ThrottledLLM(_llm, max_retries=5, delay=1.0)
+    logger.info("Standard LLM initialized successfully with rate limiting enabled")
+else:
+    llm = _llm
+    logger.info("Standard LLM initialized successfully (rate limiting disabled)")
 
 # Sentinel value representing the end of the workflow
 END = "__end__"
